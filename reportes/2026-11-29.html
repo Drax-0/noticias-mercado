@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 29 nov 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="6" style="display:inline-flex;align-items:baseline;gap:2px;background:#c4a046;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">6<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Rebote de equity del viernes se sostiene; BTC presionado por outflows de ETF y OPEC+ mantiene cuotas.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +2,3%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,6%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +2,5%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −0,7%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −1,2%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 29 nov 2026</p>
+      <h1>Sesión de fin de semana · cierre de viernes y reunión OPEC+</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Mercados cerrados</strong> · futuros y spot<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Equity cierra la semana fuerte liderado por AI; BTC bajo presión de outflows récord de ETF y OPEC+ mantiene cuotas</h2>
+    <p>El cierre del viernes post-Thanksgiving fue constructivo: el S&P 500 avanzó cerca de 7.297 (+1,60%) y el Nasdaq Composite a 24.130 (+2,31%), con el Nasdaq 100 en torno a 26.720. El oro subió a unos 3.665 (+2,5%) mientras el WTI se situó en 83,08 (−0,7%). Bitcoin cotiza cerca de 58.600 (−1,2% en 24h), bajo 60.000, con el movimiento ligado a outflows récord de ETF spot en noviembre (~USD 5,7 mil millones) y no solo a beta de tech. Hoy domingo se reúne OPEC+; fuentes indican acuerdo para mantener cuotas de producción sin cambios en el primer trimestre de 2027. El cash está cerrado; el precio relevante es el de cierre de viernes y el overnight.</p>
+    <figure>
+      <img src="https://media-cldnry.s-nbcnews.com/image/upload/newscms/2020_12/3279436/200322-new-york-stock-exchange-coronavirus-cs-1144a.jpg" alt="Piso de la Bolsa de Nueva York">
+      <figcaption>Piso de la NYSE. El cash cerró el viernes en sesión acortada; el fin de semana opera solo con futuros y spot.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">26.720</td>
+        <td class="num up">+2,3%</td>
+        <td class="num">26.200</td>
+        <td class="num">27.100</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.297</td>
+        <td class="num up">+1,6%</td>
+        <td class="num">7.150</td>
+        <td class="num">7.400</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.665</td>
+        <td class="num up">+2,5%</td>
+        <td class="num">3.550</td>
+        <td class="num">3.750</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">83,08</td>
+        <td class="num dn">−0,7%</td>
+        <td class="num">81,50</td>
+        <td class="num">85,00</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">58.600</td>
+        <td class="num dn">−1,2%</td>
+        <td class="num">55.000</td>
+        <td class="num">62.000</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Referencias de cierre de viernes y overnight. Niveles redondeados. Cash del viernes: S&P 500 ~7.297 (+1,60%), Nasdaq Composite ~24.130 (+2,31%). El movimiento de BTC está ligado a outflows de ETF y no solo a beta de índices.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bear">Bear · cripto específico</span>
+    <h3>Outflows récord de ETF Bitcoin en noviembre; BTC bajo 60.000 con Extreme Fear</h3>
+    <figure>
+      <img src="https://eq-cdn.equiti-me.com/website/images/Bitcoin_ETF_outflows_approach.original.png" alt="Bitcoin y outflows de ETF">
+      <figcaption>Representación de Bitcoin. Los ETF spot de EE.UU. registraron outflows de alrededor de USD 5,7 mil millones en noviembre, el mayor desde el lanzamiento.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Los ETF spot de Bitcoin en EE.UU. acumularon outflows netos de aproximadamente USD 5,4 a 5,8 mil millones en noviembre, superando el récord anterior de junio. El viernes 27 se retiraron unos USD 389 millones, con IBIT de BlackRock liderando. El índice Fear & Greed de cripto está en 11 (Extreme Fear). BTC cotiza cerca de 58.600, tras haber tocado mínimos cerca de 55.000 el 21 de noviembre. No hay hack o incidente de exchange mayor reportado en las últimas horas; el driver es el flujo institucional de redenciones.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEARISH] específico para BTC y el complejo cripto. No es beta pura de tech: el equity subió fuerte el viernes mientras BTC se mantiene rezagado y bajo 60.000. El mercado ya descontaba debilidad, pero las redenciones continuas amplifican la presión.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Las redenciones de ETF fuerzan ventas de BTC en el spot por parte de los custodios. Con funding rates cerca de cero y long/short ratio elevado en algunos venues, se generan liquidaciones de longs apalancados. El desacople con NQ/ES es claro: el rebote de equity no se traslada a cripto. Si los outflows se desaceleran o revierten en diciembre, el soporte de 55.000 puede sostener; de lo contrario, riesgo de testear 50.000–52.000.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · oferta</span>
+    <h3>OPEC+ se reúne hoy; acuerdo para mantener cuotas de producción en Q1 2027</h3>
+    <figure>
+      <img src="https://npr.brightspotcdn.com/legacy/wp-content/uploads/2016/08/midlandmiddle_46_custom-8aaa3f36dfd305239cdac774b6d69f558636b9c3.jpg" alt="Pump jack de crudo en Texas">
+      <figcaption>Instalaciones de bombeo. El WTI cotiza cerca de 83 tras el alivio parcial de oferta; OPEC+ decide hoy sobre cuotas de 2027.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>OPEC+ se reúne hoy domingo 29 de noviembre. Fuentes indican que hay acuerdo en principio para mantener las cuotas de producción sin cambios en el primer trimestre de 2027. La decisión se da en un contexto de guerra con Irán que interrumpe exportaciones del Golfo y de disputas internas sobre evaluaciones de capacidad (Irak y Kazajistán). El WTI cerró el viernes en 83,08 (−0,7%); Brent cerca de 90–91. No hay corte físico material adicional reportado en las últimas horas.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[NEUTRAL a ligeramente BEARISH] para el complejo energético en el corto plazo. El hold evita un recorte adicional que podría haber impulsado el precio, pero la incertidumbre geopolítica residual limita el downside. Para equity, menor presión inflacionaria inmediata es constructivo.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El hold de cuotas mantiene la expectativa de superávit en 2027 (algunas casas proyectan 5 mb/d). Eso comprime la prima de disrupción. El canal inverso para equity es limitado mientras no haya escalada en Hormuz. Si el WTI pierde 81,50 de forma sostenida, el alivio se extiende a yields; sobre 85 reabre el bid de inflación. El mercado ya estaba descontando un hold; la sorpresa sería un recorte.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bull">Bull · risk-on táctico</span>
+    <h3>Equity cierra la mejor semana en más de un año; oro sube como cobertura</h3>
+    <figure>
+      <img src="https://www.investopedia.com/thmb/ThvG00OiG46V5Savq7aByMUMigw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/HowtoBuyGoldBarsGettyImages-1689908174-dd1c5db2500f4b62a6620a1749beee7d.jpg" alt="Barras de oro">
+      <figcaption>Barras de oro. El spot avanzó cerca de 2,5% el viernes a unos 3.665, con el equity liderado por AI/tech.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El S&P 500 cerró el viernes cerca de 7.297 (+1,60%) y el Nasdaq Composite en 24.130 (+2,31%), completando la mejor semana en más de un año (+5,6% para el S&P). El movimiento fue liderado por chips y AI tras la volatilidad previa. El oro subió a unos 3.665 (+2,5%). El 10 años se situó cerca de 4,85–4,94%. Sesión acortada post-Thanksgiving; volumen moderado.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[RIESGO ACTIVADO/BULLISH] táctico en beta de índices y tech. El oro actúa como hedge residual, no como contradicción pura. No es cambio de régimen de política; el mercado sigue descontando alta probabilidad de hike residual de la Fed en diciembre.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El alivio de volatilidad (VIX cayó) y la ausencia de headlines negativos permiten mean-reversion en NQ/ES. El oro sube con yields relativamente contenidos y demanda de cobertura. Si el 10 años vuelve a subir fuerte sin soporte de crudo, el long de oro es el leg débil. Soporte oro 3.550; resistencia 3.750. NQ/ES pueden extender si Asia abre en verde el lunes.</p>
+  </article>
+
+  <p class="section-label">Volatilidad y liquidez</p>
+  <div class="card">
+    <p>VIX de cierre del viernes en torno a 23–24 (bajó en la sesión). La vol implícita de equity no está pagando cola extrema. Liquidez de fin de semana: Asia abre el lunes como referencia temprana. Spreads de futuros normales. El movimiento de BTC está ligado a outflows de ETF (no solo a beta de tech); el cripto permanece bajo presión con Extreme Fear y no amplifica el bid de índices. DXY contenido. No hay stress de funding reportado.</p>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg" alt="Edificio de la Reserva Federal">
+      <figcaption>Eccles Building. El mercado sigue descontando probabilidad elevada de hike residual en diciembre; yields anclados cerca de 4,9%.</figcaption>
+    </figure>
+  </div>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · 58%</h3>
+      <p>OPEC+ confirma el hold, el WTI se mantiene 81,50–84,50, el 10 años no supera 5,00% y no hay escalada en Hormuz. El rebote de equity de viernes se sostiene en la apertura de Asia/Europa el lunes. BTC permanece rezagado por outflows.</p>
+      <p>Objetivos: NQ 26.800–27.100; ES 7.350–7.400; XAU 3.600–3.700 mientras 3.550 aguante; WTI 82,00–84,50. BTC solo acompaña si rompe 62.000 con desaceleración de redenciones.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Invalidación · 27%</h3>
+      <p>Catalizador: escalada en Hormuz o desmentido del hold de OPEC+, o yield del 10 años sobre 5,05% con DXY al alza. Zona de reversión: ES pierde 7.150 y NQ pierde 26.200. WTI sobre 85 reabre el bid de inflación. Oro puede actuar como hedge de cola (sobre 3.750) o perder el ancla si el yield domina. BTC acelera a la baja si outflows continúan.</p>
+    </div>
+  </div>
+  <p class="muted">Residual ~15%: rango estrecho de fin de semana, sin aceptación de nuevos highs. El lunes el movimiento de Asia y la reacción a la confirmación de OPEC+ deciden el gap de apertura.</p>
+
+  <p class="section-label">Nota técnica para algoritmos</p>
+  <div class="note">
+    <p><strong>Régimen:</strong> mean-reversion de índice post-rebote de viernes, con desacople claro en cripto por flujos de ETF. No es trend-following puro en BTC. NQ y ES cerca de niveles de recuperación; VIX ~23 desaconseja vender gamma corta de overnight sin hedge de crudo o yield.</p>
+    <p><strong>Ineficiencias explotables:</strong> (1) desacople BTC vs. NQ/ES — BTC −1,2% vs. NQ +2,3%: no usarlo como beta del NQ bajo 60.000 mientras los outflows de ETF persistan; (2) oro +2,5% con yields estables: si el yield rebota a 5,00% sin headline de Hormuz, fade del long de oro; (3) WTI en 83 es el ancla del día; un break de 81,50 o 85 es el trigger de régimen, no el índice; (4) gap de Asia el lunes — fade del primer impulso si el volumen no sostiene 26.800 y el WTI no pierde 82,00.</p>
+  </div>
+
+  <footer>
+    <p>Fuentes: cierres de cash y futuros del 27 nov 2026 (S&P 500 ~7.297, Nasdaq ~24.130, WTI 83,08, oro ~3.665, BTC ~58.600). Referencias de Reuters, Bloomberg, Farside Investors, Crypto Fear & Greed. Niveles de soporte/resistencia son zonas técnicas de referencia, no órdenes.</p>
+    <p>No es consejo de inversión. Los escenarios son probabilísticos y pueden invalidarse con un solo headline de Hormuz, de OPEC+ o de yields.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
