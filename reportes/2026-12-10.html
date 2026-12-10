@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 10 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="6" style="display:inline-flex;align-items:baseline;gap:2px;background:#c08a38;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">6<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span>Futuros bajo presión por pausa de Nscale y señal hawkish de la Fed; BTC retrocede bajo 48.000</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -1,00%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -0,70%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -0,50%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,20%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -2,50%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 10 dic 2026</p>
+      <h1>Sesión de jueves · presión en futuros por AI y Fed</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Futuros y spot</strong> · preapertura<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Futuros del Nasdaq caen cerca del 1% por pausa de Nscale en data center de Anthropic; BTC retrocede bajo 48.000 tras señal de más alzas de la Fed</h2>
+    <p>El movimiento de los futuros a la mañana es negativo. Los del Nasdaq 100 operan cerca de 26.600 (−1,00%) y los del S&P 500 cerca de 7.210 (−0,70%). El WTI cotiza alrededor de 81,90 (+0,20%) y el oro cerca de 3.780 (−0,50%). Bitcoin opera en torno a 47.850 (−2,50% en 24 horas). El mercado ya estaba descontando cautela por valuaciones de inteligencia artificial y la decisión de la Fed del miércoles, que subió la tasa 25 puntos básicos y señaló posibles alzas adicionales en 2027. La pausa de Nscale en la construcción del campus Monarch para Anthropic por retrasos de financiamiento reactivó preocupaciones sobre el ritmo de inversión en infraestructura de IA. El retroceso de BTC está ligado principalmente a la señal de tasas más altas y al riesgo-off de equity, con residual de temores previos sobre criptografía; no se reportó un incidente de seguridad o hack material en las últimas 12-18 horas.</p>
+    <figure>
+      <img src="https://www.thewallstreetexperience.com/wp-content/uploads/2018/08/stock-exchange-738671_1280-1024x685.jpg" alt="Piso de la Bolsa de Nueva York">
+      <figcaption>Piso de la NYSE. Los futuros operan bajo presión a la mañana por preocupaciones de financiamiento en AI y la señal hawkish de la Fed.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">26.600</td>
+        <td class="num dn">−1,00%</td>
+        <td class="num">26.300</td>
+        <td class="num">26.900</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.210</td>
+        <td class="num dn">−0,70%</td>
+        <td class="num">7.150</td>
+        <td class="num">7.280</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.780</td>
+        <td class="num dn">−0,50%</td>
+        <td class="num">3.740</td>
+        <td class="num">3.820</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">81,90</td>
+        <td class="num up">+0,20%</td>
+        <td class="num">81,00</td>
+        <td class="num">83,00</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">47.850</td>
+        <td class="num dn">−2,50%</td>
+        <td class="num">46.500</td>
+        <td class="num">49.000</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted">Referencias de futuros y spot a la mañana del 10 de diciembre. Niveles redondeados. El movimiento de BTC está ligado principalmente a la señal de tasas más altas de la Fed y al riesgo-off de equity por el tema de financiamiento en AI, con residual de temores previos sobre criptografía; no es un driver cripto-específico puro ni un hack. Cash del miércoles: S&P 500 ~7.258 (+0,01%), Nasdaq Composite ~24.063 (+0,16%).</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bear">Bear · tecnología</span>
+    <h3>Nscale pausa construcción del data center de Anthropic en West Virginia por retrasos de financiamiento</h3>
+    <figure>
+      <img src="https://images.wsj.net/im-04317486?width=700&height=471" alt="Sitio de construcción de data center de IA">
+      <figcaption>Construcción de infraestructura de IA. Nscale anunció una pausa temporal en el campus Monarch por falta de cierre de financiamiento.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Nscale, respaldada por Nvidia, anunció que comienza a reducir el trabajo en el Monarch Compute Campus en West Virginia, un proyecto central del contrato de hasta 45.000 millones de dólares con Anthropic para capacidad de cómputo. La pausa se debe a que el financiamiento del proyecto no está cerrado y las condiciones de mercado lo retrasan; la empresa espera cerrarlo en el primer trimestre de 2027. No hay suspensión total inmediata del sitio, pero el anuncio reactivó preocupaciones sobre el ritmo de inversión en infraestructura de IA y el soporte financiero de partners como Nvidia. Los futuros del Nasdaq cayeron cerca del 1% en respuesta.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEARISH EN TECNOLOGÍA TÁCTICO] La pausa concreta en un proyecto grande de Anthropic/Nvidia eleva la prima de riesgo sobre el ciclo de inversión en AI. No es un cambio de régimen, pero limita el upside de NQ mientras no se clarifique el financiamiento.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>La duda sobre la velocidad de despliegue de capacidad reduce el bid en beta de chips e infraestructura. NQ tiene soporte en 26.300 y resistencia en 26.900. Un cierre sostenido bajo 26.500 puede extender la presión hacia 26.200; por encima de 26.900 se diluye el headline de la pausa.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bear">Bear · política monetaria</span>
+    <h3>Fed sube 25 pb y señala posibles alzas adicionales en 2027; yields y riesgo-off presionan activos</h3>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Eccles_Building_%2826088200676%29.jpg" alt="Edificio de la Reserva Federal">
+      <figcaption>Edificio Eccles de la Reserva Federal. La decisión del miércoles elevó la tasa al rango 4-4,25% y proyectó más alzas posibles en 2027.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>La Fed votó de forma unánime una suba de 25 puntos básicos el miércoles, llevando el rango de federal funds a 4-4,25%. El median del dot plot indicó posibles alzas adicionales en 2027 (alrededor de 50 pb más según reportes). El lenguaje de la presidencia se percibió hawkish respecto a inflación persistente. Los yields del 10 años operan cerca de 4,94-4,95%. Esto contribuyó al fade de BTC desde niveles sobre 50.000 y a la presión en futuros de índices a la mañana.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEARISH TÁCTICO EN RIESGO] La señal de que el ciclo de alzas no terminó limita el multiple de equity y el apetito por activos de duración larga. Neutral a ligeramente negativo para BTC por el canal de tasas reales.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Mayor trayectoria esperada de tasas reduce el valor presente de flujos futuros y eleva el costo de financiamiento. El impacto se ve en NQ/ES a la baja y en BTC que no sostuvo el rebote sobre 50.000. Mientras el 10 años no supere 5,00% de forma sostenida, el daño es contenido; por encima de ese nivel se acelera el riesgo-off.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · cripto</span>
+    <h3>Bitcoin retrocede bajo 48.000 tras fade del rebote sobre 50.000; residual de temores de criptografía y tasas</h3>
+    <figure>
+      <img src="https://thumbs.dreamstime.com/b/bitcoin-price-chart-showing-upward-trend-crypto-logo-green-arrow-symbolizing-growth-dynamic-digital-representation-s-402579443.jpg" alt="Gráfico de Bitcoin">
+      <figcaption>Bitcoin. El precio retrocedió desde niveles sobre 50.000 tras la decisión de la Fed y el riesgo-off en equity.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin cotiza cerca de 47.850, con una baja de aproximadamente 2,5% en 24 horas después de tocar máximos intradía cerca de 50.000-51.000 el miércoles. El driver principal es la señal de tasas más altas de la Fed y el riesgo-off asociado a las preocupaciones de financiamiento en AI, no un evento cripto-específico nuevo. No se reportó un incidente de seguridad, hack, pérdida de fondos o suspensión de retiros en exchanges mayores (Binance, Coinbase u otros) en las últimas 12-18 horas con impacto superior a 100 millones o movimiento de BTC >2% atribuible a ello. El residual de temores previos sobre vulnerabilidades de criptografía ante IA/cuántica sigue en el fondo, pero no es el catalizador de la sesión. Liquidaciones de posiciones largas contribuyeron al retroceso.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIXTO EN CRIPTO] El movimiento de BTC sigue en gran medida la beta de riesgo de equity y el canal de tasas, no un driver interno puro. El residual de percepción de riesgo criptográfico limita la recuperación mientras no se descarte por completo.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>La correlación con NQ/ES y la sensibilidad a yields reales explican la mayor parte del retroceso. Mientras no aparezca un headline concreto de vulnerabilidad explotable o un incidente de exchange, el soporte en 46.500 se mantiene. Por debajo de 46.500 reabre el riesgo de testeo de 45.000; sobre 49.000 se diluye el fade de la sesión.</p>
+  </article>
+
+  <p class="section-label">Volatilidad y liquidez</p>
+  <p>La volatilidad implícita de equity permanece contenida pero el VIX derivado operó cerca de 21-22 en la preapertura. Realized de la sesión previa fue baja en índices cash. Liquidez de apertura normal. DXY cerca de 104,8-104,9. USD/JPY ~161. No hay stress de funding. BTC muestra realized moderada; el retroceso de −2,5% está ligado principalmente al riesgo-off de equity y la señal de tasas de la Fed, no a un evento cripto-específico como hack o salidas extremas de ETF en las últimas horas. No se reportaron liquidaciones masivas nuevas atribuibles a un incidente de exchange.</p>
+  <figure>
+    <img src="https://gcaptain.com/wp-content/uploads/2025/09/shutterstock_2507213927-scaled.jpg" alt="Tanquero de crudo">
+    <figcaption>Tanquero de crudo. El WTI opera casi plano cerca de 81,90 mientras el oro retrocede levemente.</figcaption>
+  </figure>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · 55%</h3>
+      <p>Los futuros consolidan la baja contenida, NQ se mantiene sobre 26.300 y el WTI no rompe 83. No hay nueva escalada en el financiamiento de Nscale ni headline negativo adicional de la Fed o CPI. BTC sostiene 46.500.</p>
+      <p>Objetivos: NQ 26.400–26.800; ES 7.180–7.260; XAU 3.750–3.810; WTI 81,50–82,50. BTC 47.000–48.800.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Invalidación · 28%</h3>
+      <p>Catalizador: confirmación de retrasos mayores en financiamiento de proyectos de AI o CPI más alto de lo esperado que refuerce más alzas de tasas. Zona de reversión: ES pierde 7.150 y NQ pierde 26.300. BTC bajo 46.500 reabre el riesgo de mínimos recientes.</p>
+    </div>
+  </div>
+  <p class="muted">Residual ~17%: rango estrecho hasta que el volumen de cash de EE.UU. confirme el gap de apertura. El CPI de noviembre llega hoy y puede mover yields.</p>
+
+  <p class="section-label">Nota técnica para algoritmos</p>
+  <div class="note">
+    <p><strong>Régimen:</strong> presión táctica post-Fed y por headline de financiamiento AI, con desacople limitado. No es trend-following puro. NQ a ~1% del cierre previo; BTC retrocedió una porción del rebote del miércoles.</p>
+    <p><strong>Ineficiencias explotables:</strong> (1) desacople BTC vs. índices — BTC −2,5% con NQ −1%: el residual de temores de criptografía puede amplificar el downside si el riesgo-off continúa, pero no usarlo como beta pura del NQ mientras no confirme bajo 46.500; (2) WTI plano con oro a la baja: el canal de inflación residual es limitado si no rompe 83; (3) fade del primer impulso de NQ si el volumen no sostiene 26.700 y reaparecen headlines de pausa de Nscale; (4) el CPI de hoy puede generar mean-reversion si sale en línea.</p>
+  </div>
+
+  <footer>
+    <p>Reporte matutino institucional · 10 de diciembre de 2026 · Corte ~08:00 ART. Precios aproximados de futuros y spot. No es consejo de inversión. Fuentes: wires de mercado, Bloomberg, Reuters, CoinDesk y agregadores cripto.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
