@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 14 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="4" style="display:inline-flex;align-items:baseline;gap:2px;background:#a8be48;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">4<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span>Recuperación modesta de futuros; crudo rebota tras caída del viernes y BTC cede por salidas de ETF</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1%21" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq 100</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,40%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1%21" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&amp;P 500</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,50%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -1,00%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,00%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -2,00%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 14 dic 2026</p>
+      <h1>Sesión de lunes · recuperación de futuros y rebote del crudo</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Preapertura</strong> · futuros y spot<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Futuros de índices suben levemente al inicio de la semana; el crudo rebota y BTC cede por salidas de ETF</h2>
+    <p>El movimiento de los futuros a la mañana es de recuperación modesta. Los del Nasdaq 100 operan cerca de 26.400 (+0,40%) y los del S&amp;P 500 cerca de 7.100 (+0,50%). El WTI cotiza alrededor de 77,80 (+1,00%) tras la caída fuerte del viernes y el oro cerca de 3.695 (−1,00%). Bitcoin opera en torno a 47.400 (−2,00% en 24 horas). El mercado ya estaba descontando las subas de tasas de la Fed y las dudas de AI de la semana; la semana incluye resultados de Oracle hoy y decisiones de bancos centrales. El movimiento de BTC está ligado principalmente a salidas netas de ETF spot y al entorno de tasas altas, no solo a beta de tecnología. No se registró un nuevo incidente de seguridad mayor en exchanges en las últimas 12-18 horas.</p>
+    <figure>
+      <img src="https://bloximages.newyork1.vip.townnews.com/ktbs.com/content/tncms/assets/v3/editorial/1/06/1065ef36-305c-5956-9cd1-a42c6dbac41b/6b12e51847250.image.jpg?crop=1821%2C956%2C173%2C0&resize=1200%2C630&order=crop%2Cresize" alt="Petroleros en el estrecho de Ormuz">
+      <figcaption>Petroleros cerca del estrecho de Ormuz. El crudo rebota levemente tras la caída del viernes por tensiones residuales en la región.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">26.400</td>
+        <td class="num up">+0,40%</td>
+        <td class="num">26.200</td>
+        <td class="num">26.550</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.100</td>
+        <td class="num up">+0,50%</td>
+        <td class="num">7.040</td>
+        <td class="num">7.150</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.695</td>
+        <td class="num dn">−1,00%</td>
+        <td class="num">3.670</td>
+        <td class="num">3.730</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">77,80</td>
+        <td class="num up">+1,00%</td>
+        <td class="num">76,50</td>
+        <td class="num">79,00</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">47.400</td>
+        <td class="num dn">−2,00%</td>
+        <td class="num">46.800</td>
+        <td class="num">48.200</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted">Referencias de futuros y spot a la mañana del 14 de diciembre. Niveles redondeados. El movimiento de BTC está ligado principalmente a salidas netas de ETF spot de las últimas sesiones y al entorno de tasas de interés elevadas tras la suba de la Fed, no solo a beta de acciones tecnológicas. Fear &amp; Greed Index en zona de miedo extremo. No hay nuevo hack o incidente de seguridad en exchanges mayores que mueva el precio de forma clara por encima del 2%.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bull">Bull · commodities / geo</span>
+    <h3>El crudo WTI rebota hacia 77,80 tras la caída de más del 5% del viernes por tensiones residuales en el Golfo</h3>
+    <figure>
+      <img src="https://www.reuters.com/resizer/v2/XTZ5RHCWDBKN5EFXYMJU564GWM.jpg?auth=998e756708a17962bd74d5435977744a25d4ba39db970ab1a8ee05d1c08e4d56&height=1005&width=1920&quality=80&smart=true" alt="Petrolero en el mar">
+      <figcaption>Petrolero. El precio del crudo recupera parte de la caída del viernes por amenazas hutíes y reportes sobre el estrecho de Ormuz, aunque el US Central Command negó ataques a buques.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El WTI opera cerca de 77,80 dólares por barril, con una suba de aproximadamente 1%, después de haber cerrado el viernes cerca de 77,20 (−5,75%). El Brent se sitúa alrededor de 85,50. El driver principal es la cautela por posibles ataques hutíes y reportes de minas en el estrecho de Ormuz, que el Comando Central de EE.UU. calificó como falsos. La AIE recortó su previsión de superávit para 2027. El mercado ya estaba descontando la oferta robusta; el rebote es técnico y de ajuste de posiciones.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BULL EN COMMODITIES] El rebote alivia parte de la presión bajista, pero no revierte la tendencia semanal de caída. Menor precio del crudo respecto a picos anteriores sigue apoyando el apetito por riesgo en equity.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Un crudo contenido reduce presión inflacionaria residual y apoya múltiplos de equity. Mientras el WTI se mantenga por debajo de 79, el soporte cercano está en 76,50. Un avance por encima de 79 puede reintroducir preocupación de costos.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bull">Bull · equity / tech</span>
+    <h3>Futuros de índices recuperan terreno al inicio de la semana; Oracle reporta resultados hoy</h3>
+    <figure>
+      <img src="https://media.gettyimages.com/id/2309058996/photo/markets-react-to-final-fed-interest-rate-decision-of-2026.jpg?s=594x594&w=0&k=20&c=uqhQ_WTwDxQz-ZJEOKnDXm3lrD7mzfJyvyVxppOJmW8=" alt="Traders en el piso del NYSE">
+      <figcaption>Piso de trading del NYSE. Los futuros suben levemente después de las pérdidas semanales por dudas de AI y tasas más altas.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Los futuros del Nasdaq 100 operan cerca de 26.400 (+0,40%) y los del S&amp;P 500 cerca de 7.100 (+0,50%). El movimiento refleja una recuperación tras las caídas de la semana (Nasdaq −2,5%, S&amp;P −3,2%). Oracle reporta resultados después del cierre hoy, y Micron el jueves. El mercado ya estaba descontando el camino de tasas más restrictivo de la Fed. Asia subió de forma moderada.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BULL EN EQUITY] La recuperación es contenida y no borra las pérdidas semanales. Los inversores esperan los resultados de tecnología para evaluar el gasto en AI y los márgenes.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El alivio en múltiples de tecnología arrastra a NQ. Mientras NQ se mantenga por encima de 26.200, la resistencia cercana está en 26.550. Un cierre por debajo de 26.200 puede reabrir la zona de 26.000.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bear">Bear · cripto / ETF</span>
+    <h3>Bitcoin cede hacia 47.400 con salidas de ETF y presión de tasas altas; sin nuevo incidente de seguridad mayor</h3>
+    <figure>
+      <img src="https://maketo.com/og/assets/price.f356d4647d722e0cae1a4547213b61684373f6d9ba55e1be250c6355b0ad160d.png" alt="Gráfico histórico de Bitcoin">
+      <figcaption>Gráfico de precio de Bitcoin. El activo opera cerca de 47.400 después de haber cerrado la semana cerca de 47.500, con salidas netas de ETF.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin cotiza cerca de 47.400, con una baja de aproximadamente 2% en 24 horas. Los ETF spot de EE.UU. registraron salidas netas de cerca de 197 millones de dólares el viernes, después de una semana con entradas previas. El movimiento está ligado principalmente a los flujos de ETF y al entorno de tasas de interés más altas (Fed en rango 4-4,25% con expectativas de otra suba), no solo a la beta de tecnología. No hay un nuevo hack, pérdida de fondos o suspensión de retiros en exchanges mayores (Binance, Coinbase u otros) en las últimas 12-18 horas que supere los 100 millones o mueva el precio de forma clara por encima del 2%. Reportes residuales sobre la vulnerabilidad Taproot de Ledger y un exploit menor en un protocolo Solana no generaron impacto material. Fear &amp; Greed Index en zona de miedo extremo.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEAR EN CRIPTO] La presión de salidas de ETF y tasas altas pesa sobre el precio. El riesgo residual de seguridad desde el hack de Binance de octubre limita la liquidez, pero no hay driver cripto-específico nuevo hoy.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Las salidas de ETF reducen demanda institucional directa y presionan el precio. Mientras no consolide por encima de 48.200, el soporte cercano está en 46.800. Un cierre sostenido por debajo de 46.800 puede reabrir la zona de 45.500. Las liquidaciones de posiciones largas fueron moderadas; el movimiento es de flujos y macro, no de shock de seguridad.</p>
+  </article>
+
+  <p class="section-label">Volatilidad</p>
+  <p>El VIX cerró el viernes cerca de 23,2. Los futuros de índices operan con rango contenido a la mañana. En cripto, la volatilidad de BTC permanece elevada por la liquidez más delgada post-hack de Binance de octubre y la correlación con el entorno de tasas; el movimiento de hoy está ligado principalmente a salidas de ETF spot y a la presión macro de tasas altas, no a un nuevo shock cripto-específico mayor. El WTI muestra el rebote técnico tras la mayor variación diaria del viernes. El oro opera con presión por el dólar fuerte y expectativas de más subas de tasas.</p>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · consolidación con sesgo positivo</h3>
+      <p>Los futuros mantienen las ganancias de la mañana y cierran con variaciones moderadas (NQ +0,2% a +0,7%, ES +0,2% a +0,6%). BTC se mantiene entre 46.800 y 48.200. El mercado digiere los resultados de Oracle y el rebote del crudo sin nuevo catalizador negativo. El WTI consolida cerca de 78.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Inverso · reanudación del risk-off</h3>
+      <p>Resultados débiles de Oracle o renovadas dudas de AI empujan NQ por debajo de 26.200 y ES por debajo de 7.040. BTC pierde 46.800 y acelera hacia 45.500. El oro no sostiene 3.670 y el WTI cede por debajo de 76,50. El VIX supera 25.</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <p class="lbl">Nota técnica</p>
+    <p>NQ opera por encima de su media de 20 sesiones tras el rebote. El soporte inmediato está en 26.200; la resistencia en 26.550. ES tiene soporte en 7.040 y resistencia en 7.150. XAU/USD enfrenta resistencia en 3.730 y soporte en 3.670. WTI, tras el rebote, tiene soporte en 76,50. BTC mantiene el rango 46.800-48.200; la pérdida de 46.800 abriría 45.500. El movimiento de BTC está correlacionado con el entorno macro de tasas y flujos de ETF, con componente residual de liquidez delgada post-Binance; no hay divergencia cripto-específica material hoy por un nuevo incidente de seguridad.</p>
+  </div>
+
+  <footer>
+    <p>Reporte matutino institucional · 14 de diciembre de 2026 · Corte ~08:00 ART. Precios aproximados de futuros y spot. No constituye consejo de inversión. Fuentes: Bloomberg, Reuters, CoinDesk, The Block y datos de mercado públicos.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
