@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 16 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="6" style="display:inline-flex;align-items:baseline;gap:2px;background:#c9a64a;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">6<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span>Futuros rebotan tras selloff de martes por PPI y AI; BTC cerca de 44.000 con liquidaciones de largos</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1%21" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq 100</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,00%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1%21" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,70%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -1,00%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,60%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -2,50%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 16 dic 2026</p>
+      <h1>Sesión de miércoles · futuros rebotan tras caída de martes</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Futuros y spot</strong> · preapertura<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Futuros de índices suben tras el selloff de martes por datos de PPI y dudas de AI; BTC opera cerca de 44.000 con liquidaciones de posiciones largas</h2>
+    <p>El movimiento de los futuros a la mañana es de rebote. Los del Nasdaq 100 operan cerca de 26.250 (+1,00%) y los del S&P 500 cerca de 6.950 (+0,70%). El WTI cotiza alrededor de 76,60 (+0,60%) y el oro cerca de 3.660 (−1,00%). Bitcoin opera en torno a 44.000 (−2,50% en 24 horas). El mercado ya estaba descontando expectativas de más subas de tasas de la Fed tras el core PPI de noviembre y comentarios de Williams. El rebote de equity se apoya en resultados de Oracle y nombres de AI. El movimiento de BTC está ligado principalmente a expectativas de tasas más altas, salidas de ETF spot y liquidaciones de largos apalancados, no solo a beta de tech. No se registró un nuevo incidente de seguridad, hack o suspensión de retiros mayor en exchanges en las últimas 12-18 horas.</p>
+    <figure>
+      <img src="https://img.andrewprokos.com/NEW-YORK-STOCK-EXCHANGE-EXTERIOR-GW-DAY-1000PX.jpg" alt="Exterior del New York Stock Exchange">
+      <figcaption>Exterior del New York Stock Exchange. Los futuros rebotan a la mañana tras la caída de martes.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">26.250</td>
+        <td class="num up">+1,00%</td>
+        <td class="num">26.000</td>
+        <td class="num">26.450</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">6.950</td>
+        <td class="num up">+0,70%</td>
+        <td class="num">6.890</td>
+        <td class="num">7.000</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.660</td>
+        <td class="num dn">−1,00%</td>
+        <td class="num">3.620</td>
+        <td class="num">3.700</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">76,60</td>
+        <td class="num up">+0,60%</td>
+        <td class="num">75,80</td>
+        <td class="num">77,50</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">44.000</td>
+        <td class="num dn">−2,50%</td>
+        <td class="num">43.500</td>
+        <td class="num">45.000</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted">Referencias de futuros y spot a la mañana del 16 de diciembre. Niveles redondeados. El movimiento de BTC está ligado a expectativas de tasas más altas de la Fed, salidas netas de ETF spot (cientos de millones en días recientes) y liquidaciones concentradas en posiciones largas apalancadas, no solo a la beta de equity tech. No hay un incidente de seguridad nuevo de exchanges en las últimas 12-18 horas. Fear & Greed Index en zona de miedo extremo.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bull">Bull · equity / tech</span>
+    <h3>Futuros rebotan con Oracle y nombres de AI; Nasdaq 100 cerca de +1%</h3>
+    <figure>
+      <img src="https://cdn.mos.cms.futurecdn.net/ZHJUFrmv6Qr2Ts2bGLyCTm-1920-80.jpg" alt="Sala de servidores de data center">
+      <figcaption>Infraestructura de data center. Oracle reportó resultados mejores a lo esperado y guías de cloud fuertes, impulsando el rebote de tech.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Los futuros del Nasdaq 100 suben alrededor de 1,00% y los del S&P 500 cerca de 0,70% a la mañana, revirtiendo parte de la caída de martes. Oracle avanzó cerca de 10% tras reportar ingresos y guía de cloud por encima de expectativas, con contratos nuevos relevantes. Nombres de AI y semiconductores contribuyen al rebote. El mercado ya estaba descontando parte de la presión de tasas; los resultados de Oracle aportan soporte específico a equity tech.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BULL EN RIESGO] El rebote reduce la presión inmediata tras dos sesiones de caída. El sector tech lidera, mientras el resto del mercado sigue más contenido por las expectativas de la Fed.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Mejores resultados de cloud y AI mejoran el atractivo relativo de equity tech frente a tasas más altas. Mientras el rebote se mantenga por encima de los mínimos de martes, el soporte cercano está en 26.000 para NQ. Una pérdida de ese nivel reabre presión de venta.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · equity / governance</span>
+    <h3>Nvidia sigue bajo escrutinio por Huang pero rebota con el sector AI</h3>
+    <figure>
+      <img src="https://cdn.mos.cms.futurecdn.net/43PYejaaknyFMnCCJj2dKf.jpg" alt="Jensen Huang junto al logo de Nvidia">
+      <figcaption>Jensen Huang, CEO de Nvidia. El escrutinio sobre su conducta y controles de exportación continúa, pero la acción rebota con el sector.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Nvidia cayó 3,6% el martes a cerca de 119 dólares, su nivel más bajo del año y aproximadamente la mitad del pico de octubre. El driver es el escrutinio continuo sobre el CEO Jensen Huang (declaraciones adicionales en audiencia y posibles investigaciones) y restricciones de exportación. A la mañana del miércoles la acción rebota cerca de 1-2% junto con el sector AI y Oracle. El mercado ya estaba descontando parte de los riesgos de governance y controles.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] El rebote alivia la presión de corto plazo, pero el riesgo de headlines adicionales de governance o regulación mantiene volatilidad elevada en el nombre y en semiconductores.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El peso de Nvidia en el Nasdaq amplifica movimientos de tech. Un rebote sostenido apoya NQ; nuevas noticias adversas sobre Huang o exportación pueden reintroducir venta concentrada en el sector.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bear">Bear · cripto</span>
+    <h3>Bitcoin cerca de 44.000 con liquidaciones de largos y salidas de ETF; sin incidente de seguridad nuevo</h3>
+    <figure>
+      <img src="https://thumbs.dreamstime.com/b/gold-bitcoin-atop-pile-gold-coins-closeup-view-golden-bitcoin-stands-top-stack-gold-coins-displaying-dazzling-317582406.jpg" alt="Moneda de Bitcoin dorada">
+      <figcaption>Bitcoin. El precio opera cerca de 44.000 con liquidaciones de posiciones largas apalancadas en las últimas horas.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin cotiza cerca de 44.000, con una baja de aproximadamente 2,5% en 24 horas y mínimos intradía cerca de 43.700-43.900. Las liquidaciones de posiciones largas apalancadas sumaron cientos de millones de dólares en cripto en las últimas horas. Se reportaron salidas netas de ETF spot de Bitcoin en días recientes (cientos de millones). El driver principal es la expectativa de más subas de tasas de la Fed y el dólar más fuerte. No se registró un hack, pérdida de fondos, suspensión de retiros o crisis en exchanges mayores en las últimas 12-18 horas que supere USD 100 millones o mueva BTC de forma clara. El incidente de Binance de octubre (estimado ~USD 6.300 millones) permanece cerrado a nivel de clientes, con retiros normalizados.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEAR] La presión de tasas y liquidaciones mantiene el sesgo bajista de corto plazo en BTC. El Fear & Greed Index permanece en miedo extremo.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Expectativas de tasas más altas reducen el atractivo de activos especulativos. Las liquidaciones de largos amplifican el movimiento a la baja. Mientras BTC se mantenga por debajo de 45.000, el soporte cercano está en 43.500. Un quiebre de ese nivel puede acelerar ventas adicionales.</p>
+  </article>
+
+  <p class="section-label">Volatilidad</p>
+  <p>La volatilidad implícita permanece elevada tras la caída de martes y el rebote de miércoles. El VIX cerró cerca de 24-25 el martes. En equity, el movimiento de futuros a la mañana es de recuperación pero con sesgo de tasas. En BTC, la volatilidad de corto plazo está impulsada por liquidaciones de largos y salidas de ETF, ligada a un driver macro de tasas (no a un evento cripto-específico de seguridad). El oro corrige con el dólar más fuerte. No se observa un shock de liquidez nuevo en exchanges.</p>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · rebote contenido</h3>
+      <p>Los futuros mantienen la recuperación si no hay más datos hawkish o headlines adversos de AI/Nvidia. NQ sostiene por encima de 26.000 y BTC consolida cerca de 44.000. Probabilidad aproximada 55%.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Inverso · presión de tasas retoma</h3>
+      <p>Comentarios adicionales de la Fed o datos confirman más subas de tasas. Futuros pierden los mínimos de martes y BTC testa 43.500 con más liquidaciones. Probabilidad aproximada 45%.</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <p class="lbl">Nota técnica</p>
+    <p>Los futuros de NQ y ES operan por encima de los cierres de martes pero aún por debajo de máximos recientes de la semana. En BTC, el precio permanece por debajo de la media de corto plazo y el soporte de 45.000. Un cierre de sesión por encima de los máximos de la mañana en equity confirmaría el rebote; en BTC, una recuperación por encima de 45.000 reduciría la presión de liquidaciones. Niveles redondeados a la mañana del 16 de diciembre.</p>
+  </div>
+
+  <footer>
+    <p>Reporte Diario de Mercado · 16 dic 2026 · Corte ~08:00 ART. No es consejo de inversión. Fuentes: movimiento de precios de futuros y spot, reportes de mercado y noticias de las últimas 12-18 horas.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
