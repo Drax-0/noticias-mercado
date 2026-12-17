@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 17 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="6" style="display:inline-flex;align-items:baseline;gap:2px;background:#c98a30;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">6<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Futuros de Nasdaq suben cerca del 1,9% por optimismo en chips; BTC rebota sobre 45.000 pese a salidas de ETF.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,90%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,25%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,70%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,50%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +2,50%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 17 dic 2026</p>
+      <h1>Sesión de jueves · optimismo en chips y rebotes en riesgo</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Preapertura</strong> · futuros y spot<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Futuros del Nasdaq suben cerca del 1,9% por acuerdos de chips y señales de exportación a China; BTC recupera 45.000</h2>
+    <p>Los futuros del Nasdaq 100 operan cerca de 27.000 (+1,9%) y los del S&P 500 cerca de 7.100 (+1,25%) en la mañana del jueves. El movimiento sigue al cierre del miércoles en verde, impulsado por reportes de que Trump señaló apertura a exportar más chips no avanzados a China y por un acuerdo de 8.500 millones de dólares entre Micron y Apple para chips de memoria. El oro cotiza alrededor de 3.680 (+0,7%) y el WTI cerca de 79,50 (+1,5%) por ataques a buques en el estrecho de Hormuz. Bitcoin opera cerca de 45.150 (+2,5% en 24 horas), tras un mínimo cerca de 42.500 el miércoles. El rebote de BTC acompaña la beta de tech, pero persisten salidas netas de ETF spot por alrededor de 1.060 millones de dólares en cinco días. No hay un incidente de seguridad nuevo en exchanges mayores en las últimas horas que mueva el precio de forma independiente.</p>
+    <figure>
+      <img src="https://www.reuters.com/resizer/v2/ZL3QZQKE2VPRJJFPUHVLDRB23U.jpg?auth=4562bb17930d5b84ba1679dbcb745d6bd6b3e1eac63bca9ed5ea8fd7d4ad6d3f&height=1005&width=1920&quality=80&smart=true" alt="Operadores en el piso de la NYSE">
+      <figcaption>Piso de la NYSE. Los futuros de índices suben por el segundo día consecutivo impulsados por el sector de semiconductores.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">27.000</td>
+        <td class="num up">+1,90%</td>
+        <td class="num">26.500</td>
+        <td class="num">27.200</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.100</td>
+        <td class="num up">+1,25%</td>
+        <td class="num">7.030</td>
+        <td class="num">7.150</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.680</td>
+        <td class="num up">+0,70%</td>
+        <td class="num">3.650</td>
+        <td class="num">3.720</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">79,50</td>
+        <td class="num up">+1,50%</td>
+        <td class="num">78,00</td>
+        <td class="num">81,00</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">45.150</td>
+        <td class="num up">+2,50%</td>
+        <td class="num">43.500</td>
+        <td class="num">46.000</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Referencias de preapertura y overnight. Niveles redondeados. El miércoles el S&P 500 cerró cerca de 6.974 (+1,17%) y el Nasdaq Composite cerca de 23.449 (+1,48%). El movimiento de BTC está ligado principalmente a la recuperación de acciones tecnológicas y cobertura de cortos, no a un evento cripto-específico nuevo; las salidas de ETF continúan.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bull">Bull · riesgo</span>
+    <h3>Futuros de Nasdaq suben cerca del 1,9% por optimismo en chips y exportaciones a China</h3>
+    <figure>
+      <img src="https://www.reuters.com/resizer/v2/W4UF3RZ7QFOAFH374CZAHDSVOI.jpg?auth=adc68a73e15cae96a068dc82cb35ef2e6b4f82c2636b532f7bedf224f0e001c0&width=1920&quality=80" alt="Operadores en el piso de trading">
+      <figcaption>Operadores en el piso. El rally de semiconductores se extiende tras señales de mayor exportación de chips a China y acuerdos de IA.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Los futuros del Nasdaq 100 operan cerca de 27.000 (+1,9%) y los del S&P 500 cerca de 7.100 (+1,25%). El impulso viene de reportes de que Trump indicó disposición a exportar más chips no avanzados a China en conversaciones con Xi, y de un acuerdo de 8.500 millones de dólares entre Micron y Apple para chips de memoria. Acciones de Nvidia, AMD e Intel suben en premarket. Micron reporta resultados después del cierre. El mercado ya descontaba parte de la cautela por tasas, pero el optimismo de corto plazo en el sector de chips domina la mañana.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BULLISH táctico] en equity tech. El rebote se sostiene por el segundo día, pero los traders siguen asignando alta probabilidad a una suba de tasas de la Fed en enero (cerca del 80%).</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Las señales de menor restricción en exportaciones de chips reducen el descuento de riesgo geopolítico en el sector de semiconductores. El acuerdo Micron-Apple valida demanda de memoria para IA. Si Micron entrega resultados y guía sólidos, el movimiento puede extenderse. Si hay decepción o si Lutnick enfrenta preguntas duras sobre exportaciones en el Congreso, el rally pierde fuerza. Soporte de NQ cerca de 26.500; resistencia 27.200.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · cripto</span>
+    <h3>Bitcoin rebota sobre 45.000 acompañando el rally de tech, pero las salidas de ETF continúan</h3>
+    <figure>
+      <img src="https://news.bitcoin.com/_next/image/?url=https%3A%2F%2Fstatic.news.bitcoin.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcrypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound.png&w=1920&q=75" alt="Gráfico de Bitcoin en recuperación">
+      <figcaption>Bitcoin opera cerca de 45.150 tras tocar mínimos cerca de 42.500. El rebote acompaña tech, pero el índice de miedo sigue en extremo.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin opera cerca de 45.150 (+2,5% en 24 horas), tras un mínimo cerca de 42.500 el miércoles. El movimiento sigue el rally de acciones tecnológicas. Los ETF spot de bitcoin en EE.UU. registraron salidas netas acumuladas de alrededor de 1.060 millones de dólares en cinco días de negociación. Hubo liquidaciones de posiciones, con predominio de cortos en las horas de recuperación. El índice de Fear & Greed se mantiene en extremo miedo (cerca de 8). No se reportó un hack, pérdida de fondos o suspensión de retiros material en Binance, Coinbase u otros exchanges mayores en las últimas 12-18 horas. El proceso de recuperación del incidente de octubre en Binance continúa con movimientos de wallets y reclamos judiciales sobre USDC congelado, pero no es el driver del precio de hoy.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIXTO] para BTC. El rebote es real y acompaña la beta de tech, pero las salidas de ETF y el sentimiento extremo limitan la convicción. No es un evento cripto-específico de shock; es principalmente seguimiento de equity.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>La recuperación en NQ y el sector de chips reduce la presión de venta en activos de riesgo, incluyendo BTC. Las liquidaciones de cortos amplifican el rebote de corto plazo. Las salidas de ETF siguen reduciendo la demanda institucional directa. Si BTC sostiene 44.000-45.000, el rango se estabiliza; una pérdida clara abre de nuevo 43.000 o menos. El oro sube de forma más contenida, lo que indica que el movimiento de riesgo es selectivo.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bear">Bear · inflación</span>
+    <h3>Crudo WTI sube cerca del 1,5% por ataques a buques en el estrecho de Hormuz</h3>
+    <figure>
+      <img src="https://i.abcnewsfe.com/a/a2ba7c0f-ca21-4cef-948d-3b5e45bb0ee1/iran-3-rt-gmh-260311_1773232975739_hpMain.jpg" alt="Buque petrolero con humo">
+      <figcaption>Ataques a buques en la región del estrecho de Hormuz sostienen el precio del crudo.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El WTI opera cerca de 79,50 (+1,5%), extendiendo la ganancia del miércoles de más del 3%. Irán intensificó ataques a buques en el estrecho de Hormuz y zonas cercanas, con reportes de varios tanqueros afectados. El oro opera alrededor de 3.680 (+0,7%), rebotando desde un mínimo de dos semanas. El mercado de tasas sigue descontando alta probabilidad de suba de la Fed en enero. El BCE se espera que suba tasas hoy.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEARISH relativo] para riesgo por posible presión inflacionaria. Bullish de corto plazo para el crudo. Neutral-mixto para oro, que encuentra demanda de cobertura pero enfrenta yields altos.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Las disrupciones de oferta en Hormuz elevan el premium de riesgo en el crudo. Eso puede alimentar expectativas de inflación y limitar el espacio para que la Fed afloje. Si los ataques se intensifican, el WTI puede probar 81. El oro se beneficia de forma limitada por la debilidad del dólar y compras de valor tras la caída reciente. Soporte de oro 3.650; resistencia 3.720.</p>
+  </article>
+
+  <p class="section-label">Volatilidad y liquidez</p>
+  <div class="card">
+    <p>El VIX se mantiene contenido tras el cierre del miércoles en verde. La vol implícita de equity refleja el alivio de corto plazo en tech. Liquidez de preapertura normal. DXY cerca de 106 con leve debilidad. USD/JPY elevado. No hay stress de funding. BTC muestra un rebote de alrededor de 2,5% en 24 horas, ligado principalmente a la beta de tech y cobertura de cortos, no a un evento cripto-específico nuevo (no hay hack o crisis de exchange material en las últimas horas). Las salidas de ETF continúan como ancla de mediano plazo. ETH también sube en el rango de 2-4%.</p>
+    <figure>
+      <img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-77162,resizemode-75,msid-136806964/markets/commodities/news/oil-price-today-december-17-brent-crude-rises-to-87-as-fresh-strikes-raise-supply-worries-what-are-experts-saying.jpg" alt="Barriles de crudo y gráfico">
+      <figcaption>El crudo sube por tensiones en Hormuz. El WTI opera cerca de 79,50.</figcaption>
+    </figure>
+  </div>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · 55%</h3>
+      <p>Los futuros de índices sostienen el rebote, Micron no decepciona y BTC se estabiliza sobre 44.500. El crudo se mantiene elevado pero sin escalada mayor. El oro se mantiene en rango. Los bancos centrales no sorprenden de forma agresiva.</p>
+      <p>Objetivos: NQ 27.100–27.300; ES 7.120–7.180; XAU 3.660–3.720; WTI 79,00–80,50. BTC acompaña solo si sostiene 45.000.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Invalidación · 28%</h3>
+      <p>Catalizador: Micron decepciona, Lutnick enfrenta presión fuerte sobre exportaciones, o los ataques en Hormuz se intensifican de forma material. Zona de reversión: ES pierde 7.030 y NQ pierde 26.500. BTC puede ceder bajo 44.000 si las salidas de ETF se aceleran. Oro puede subir más como hedge o ceder si los yields dominan.</p>
+    </div>
+  </div>
+  <p class="muted">Residual ~17%: rango estrecho hasta los resultados de Micron y las decisiones de bancos centrales. El movimiento de Asia y el resultado de Micron deciden el cierre de la sesión.</p>
+
+  <p class="section-label">Nota técnica para algoritmos</p>
+  <div class="note">
+    <p><strong>Régimen:</strong> mean-reversion y seguimiento de momentum de corto plazo en índices tras dos días de recuperación en tech. No es trend-following puro de largo. NQ y ES a ~1,5-2% de la recuperación. VIX contenido desaconseja vender gamma corta agresiva sin hedge.</p>
+    <p><strong>Ineficiencias explotables:</strong> (1) desacople parcial BTC vs. NQ — BTC +2,5% mientras futuros de índices suben más fuerte: usarlo como beta del NQ solo sobre 45.000 con cuidado por salidas de ETF; (2) crudo +1,5% con equity en verde: si Hormuz escala sin headline de equity, el long de crudo es el leg fuerte; (3) salidas de ETF son el ancla de mediano plazo en cripto; un dato de flujos del día es el trigger de confirmación, no solo el índice; (4) gap de apertura — fade del primer impulso si el volumen no sostiene 27.100 y BTC no sostiene 45.000.</p>
+  </div>
+
+  <footer>
+    <p>Fuentes: preapertura y overnight del 17 dic 2026 (futuros NQ/ES, oro ~3.680, WTI ~79,50, BTC ~45.150). Referencias de Reuters, Cointelegraph, Bloomberg, WSJ. Niveles de soporte/resistencia son zonas técnicas de referencia, no órdenes.</p>
+    <p>No es consejo de inversión. Los escenarios son probabilísticos y pueden invalidarse con un solo dato de resultados de Micron o de escalada geopolítica.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
