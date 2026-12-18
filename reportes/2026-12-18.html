@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 18 dic 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="4" style="display:inline-flex;align-items:baseline;gap:2px;background:#a8be48;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">4<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Futuros de Nasdaq ceden cerca del 0,5% tras guía de Micron; BTC cerca de 44.500 sin evento cripto nuevo.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -0,50%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -0,25%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -1,80%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -0,70%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ -1,50%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 18 dic 2026</p>
+      <h1>Sesión de viernes · pullback tras resultados de Micron</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Preapertura</strong> · futuros y spot<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Futuros del Nasdaq ceden cerca del 0,5% tras la guía de Micron; BTC cerca de 44.500 con salidas de ETF</h2>
+    <p>Los futuros del Nasdaq 100 operan cerca de 27.500 (−0,50%) y los del S&P 500 cerca de 7.240 (−0,25%) en la mañana del viernes. El movimiento sigue al cierre del jueves en fuerte alza (Nasdaq Composite +4,1%, S&P 500 +3,2%), pero los resultados de Micron después del cierre —que superaron estimaciones de ganancias y revenue— generaron decepción por la guía y comentarios sobre demanda, con la acción cayendo cerca del 5-6% en after hours. El oro cotiza alrededor de 3.665 (−1,80%) y el WTI cerca de 80,30 (−0,70%). Bitcoin opera cerca de 44.500 (−1,50% en 24 horas). El movimiento de BTC sigue la beta de tech y no está ligado a un evento cripto-específico nuevo; no hay hack, pérdida de fondos o suspensión de retiros material en Binance, Coinbase u otros exchanges mayores en las últimas 12-18 horas. Las salidas netas de ETF spot continúan como ancla de mediano plazo.</p>
+    <figure>
+      <img src="https://news.stocktwits-cdn.com/large_Getty_Images_2305959490_f695ea03fe.jpg" alt="Operadores en el piso de la NYSE">
+      <figcaption>Piso de la NYSE. Los futuros de índices ceden tras la decepción en la guía de Micron después del fuerte rally del jueves.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">27.500</td>
+        <td class="num dn">-0,50%</td>
+        <td class="num">27.200</td>
+        <td class="num">27.700</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.240</td>
+        <td class="num dn">-0,25%</td>
+        <td class="num">7.180</td>
+        <td class="num">7.280</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.665</td>
+        <td class="num dn">-1,80%</td>
+        <td class="num">3.620</td>
+        <td class="num">3.720</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">80,30</td>
+        <td class="num dn">-0,70%</td>
+        <td class="num">79,50</td>
+        <td class="num">81,50</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">44.500</td>
+        <td class="num dn">-1,50%</td>
+        <td class="num">43.500</td>
+        <td class="num">45.500</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Referencias de preapertura y overnight. Niveles redondeados. El jueves el S&P 500 cerró cerca de 7.197 (+3,19%) y el Nasdaq Composite cerca de 24.420 (+4,14%). El movimiento de BTC está ligado principalmente a la beta de tech tras la decepción de Micron y a salidas de ETF, no a un evento cripto-específico nuevo (no hay incidente de seguridad material en las últimas horas).</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bear">Bear · tech</span>
+    <h3>Futuros de Nasdaq ceden cerca del 0,5% tras decepción en la guía de Micron</h3>
+    <figure>
+      <img src="https://news.stocktwits-cdn.com/large_Stock_exchange_fcaab528b2.jpg" alt="Piso de trading con pantallas">
+      <figcaption>Operadores en el piso. Micron superó estimaciones pero la guía y comentarios sobre demanda generaron venta en after hours y presión en futuros.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Los futuros del Nasdaq 100 operan cerca de 27.500 (−0,50%) y los del S&P 500 cerca de 7.240 (−0,25%). Micron reportó EPS ajustado de aproximadamente 39,93 vs 38,44 estimado y revenue de 63,6 mil millones (+2,3% sobre estimaciones), pero la guía del trimestre y menciones a controles de exportación y demanda china débil generaron decepción. La acción cayó cerca del 5-6% en after hours y premarket, arrastrando a otros nombres de chips (Nvidia, AMD, Intel en negativo). El mercado ya descontaba un beat fuerte; la reacción es de mean-reversion tras el rally del jueves de más del 4% en Nasdaq.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEARISH táctico] en equity tech de corto plazo. El pullback es contenido; no hay cambio de régimen. Los traders siguen asignando alta probabilidad a suba de tasas de la Fed en enero.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>La decepción en la guía de Micron reduce el momentum de corto plazo en el sector de memoria y chips. Las acciones de semiconductores lideraron el rally del jueves; la reversión parcial comprime el NQ. Si el cash abre con volumen de venta y Micron pierde más del 7%, el NQ puede probar 27.200. Si el dip se compra rápido, el rango se mantiene. Soporte de NQ cerca de 27.200; resistencia 27.700.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · cripto</span>
+    <h3>Bitcoin cede cerca de 44.500 acompañando tech; no hay incidente de seguridad nuevo</h3>
+    <figure>
+      <img src="https://www.coindesk.com/api/og/price/bitcoin?at=202612180815&sig=635d0ad00450d0aa" alt="Gráfico de precio de Bitcoin">
+      <figcaption>Bitcoin opera cerca de 44.500. El movimiento sigue la beta de tech; no hay hack o crisis de exchange material en las últimas horas.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin opera cerca de 44.500 (−1,50% en 24 horas), tras haber tocado cerca de 45.150 el jueves. El movimiento sigue el pullback de acciones tecnológicas tras Micron. Los ETF spot de bitcoin en EE.UU. continúan con salidas netas acumuladas en los últimos días (cerca de 1.060 millones de dólares en cinco sesiones previas). No se reportó un hack, pérdida de fondos, suspensión de retiros o crisis material en Binance, Coinbase u otros exchanges mayores en las últimas 12-18 horas. El proceso de recuperación del incidente de octubre en Binance (pérdida estimada de ~6,3 mil millones de dólares, cubierta por el exchange) continúa con movimientos residuales de wallets, pero no es el driver del precio de hoy. Hubo liquidaciones de posiciones largas en el pullback.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIXTO] para BTC. El precio acompaña la beta de tech a la baja; las salidas de ETF y el residual del incidente de octubre limitan la recuperación. No es un evento cripto-específico de shock.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>La decepción en Micron y el pullback en NQ reducen el apetito de riesgo, afectando a BTC como activo de beta alta. Las salidas de ETF siguen reduciendo la demanda institucional directa. Si BTC pierde 44.000 de forma clara, abre de nuevo 43.000 o menos. El oro también cede, lo que indica que el movimiento no es de flight to safety puro. El movimiento de BTC está ligado principalmente a la beta de tech, no a un driver cripto independiente.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bear">Bear · metales y energía</span>
+    <h3>Oro cede cerca del 1,8% y WTI retrocede levemente; residual de Hormuz contenido</h3>
+    <figure>
+      <img src="https://static.vecteezy.com/system/resources/previews/056/318/296/large_2x/a-pile-of-gold-bars-bullions-close-up-photo.jpg" alt="Barras de oro">
+      <figcaption>Oro cotiza cerca de 3.665. El precio cede con yields más altos y menor demanda de cobertura tras el alivio parcial en riesgo.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El oro opera alrededor de 3.665 (−1,80%), retrocediendo desde cerca de 3.680 el jueves. El WTI cotiza cerca de 80,30 (−0,70%), cediendo parte de la ganancia previa por ataques a buques en el estrecho de Hormuz. El residual geopolítico en la región se mantiene, pero sin escalada material nueva en las últimas horas. Yields del 10 años cerca de 4,97% (+7 bp). El mercado de tasas sigue descontando alta probabilidad de suba de la Fed en enero.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEARISH] de corto plazo para oro. Neutral a levemente bearish para crudo. El movimiento de oro es de mean-reversion tras el rebote; no hay shock inflacionario nuevo.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Yields más altos y menor demanda de cobertura comprimen el oro. El WTI mantiene un premium residual por Hormuz, pero la oferta física no está cortada. Si el oro pierde 3.620, el rango se abre a la baja. El WTI bajo 79,50 reduciría el soporte de inflación. Soporte de oro 3.620; resistencia 3.720. Soporte WTI 79,50; resistencia 81,50.</p>
+  </article>
+
+  <p class="section-label">Volatilidad y liquidez</p>
+  <p>El VIX se mantiene contenido tras el cierre del jueves en fuerte verde. La vol implícita de equity refleja el alivio de corto plazo, con el pullback de viernes siendo de mean-reversion. Liquidez de preapertura normal. DXY cerca de 106 con leve fortaleza. USD/JPY elevado. No hay stress de funding. BTC muestra una baja de alrededor de 1,5% en 24 horas, ligada principalmente a la beta de tech tras Micron y a salidas de ETF, no a un evento cripto-específico nuevo (no hay hack o crisis de exchange material en las últimas horas). ETH también cede en rango similar. El residual del incidente de Binance de octubre no es el driver del movimiento de hoy.</p>
+  <figure>
+    <img src="https://gcaptain.com/wp-content/uploads/2026/04/shutterstock_2673491375.jpg" alt="Buque tanquero en el mar">
+    <figcaption>El WTI cede levemente. El residual de ataques en Hormuz se mantiene contenido sin escalada material nueva.</figcaption>
+  </figure>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · 60%</h3>
+      <p>Los futuros de índices consolidan el pullback sin acelerar a la baja. Micron no pierde más del 6-7% en cash y el NQ sostiene 27.200. BTC se estabiliza sobre 44.000. El oro no rompe 3.620 y el WTI se mantiene sobre 79,50. El residual de Hormuz no escala.</p>
+      <p>Objetivos: NQ 27.300–27.600; ES 7.200–7.260; XAU 3.640–3.700; WTI 79,80–80,80. BTC acompaña solo si sostiene 44.200.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Invalidación · 25%</h3>
+      <p>Catalizador: Micron cae más del 8% en cash con volumen alto, o el residual de Hormuz escala con nuevos ataques materiales. Zona de reversión: ES pierde 7.180 y NQ pierde 27.200. BTC puede ceder bajo 43.500 si las salidas de ETF se aceleran. Oro puede bajar más o rebotar como hedge si el equity acelera a la baja.</p>
+    </div>
+  </div>
+  <p class="muted">Residual ~15%: rango estrecho hasta el cierre de viernes. El volumen del cash y el comportamiento de Micron deciden si el pullback se extiende o se compra.</p>
+
+  <p class="section-label">Nota técnica para algoritmos</p>
+  <div class="note">
+    <p><strong>Régimen:</strong> mean-reversion de corto plazo en índices tras el rally del jueves. No es trend-following puro. NQ y ES a ~0,5% de la recuperación. VIX contenido desaconseja vender gamma corta agresiva sin hedge.</p>
+    <p><strong>Ineficiencias explotables:</strong> (1) desacople parcial BTC vs. NQ — BTC −1,5% mientras futuros de índices ceden menos: usarlo como beta del NQ solo sobre 44.500 con cuidado por salidas de ETF; (2) oro −1,8% con equity en pullback contenido: si yields no suben más y no hay escalada de Hormuz, el dip de oro puede ser comprable cerca de 3.620; (3) salidas de ETF son el ancla de mediano plazo en cripto; un dato de flujos del día es el trigger de confirmación, no solo el índice; (4) gap de apertura — fade del primer impulso bajista si el volumen no sostiene 27.200 y BTC no pierde 44.000 de forma clara.</p>
+  </div>
+
+  <footer>
+    <p>Fuentes: preapertura y overnight del 18 dic 2026 (futuros NQ/ES, oro ~3.665, WTI ~80,30, BTC ~44.500). Referencias de Reuters, Yahoo Finance, CoinDesk, Morningstar, Benzinga. Niveles de soporte/resistencia son zonas técnicas de referencia, no órdenes.</p>
+    <p>No es consejo de inversión. Los escenarios son probabilísticos y pueden invalidarse con un solo dato de cash de Micron o de escalada geopolítica.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
