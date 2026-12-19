@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 19 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="4" style="display:inline-flex;align-items:baseline;gap:2px;background:#a8be48;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">4<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Rebote de BTC y cierre de equity en verde; liquidaciones cortas y beta tech.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,5%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,4%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,3%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,2%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +5,5%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 19 dic 2026</p>
+      <h1>Sesión de fin de semana · cierre de viernes y overnight cripto</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Mercados de cash cerrados</strong> · futuros y spot<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>BTC recupera 47.000 con liquidaciones de cortos; equity cierra la semana en fuerte alza</h2>
+    <p>El cierre del viernes 18 de diciembre mostró un tercer día consecutivo de subas en índices estadounidenses: S&P 500 en 7.301 (+1,46%), Nasdaq Composite en 24.888 (+1,92%) y Dow en 49.575 (+1,23%). El VIX cayó a 17,39 (−14,7%). Bitcoin operó cerca de 47.000 (+5% a +6% en 24 horas), impulsado por liquidaciones de posiciones cortas y el rebote de tech. Oro cerca de 3.660 y WTI alrededor de 81. No hay incidente de seguridad material en exchanges mayores en las últimas horas. El fin de semana opera solo con futuros y spot; el movimiento de BTC es el principal driver de riesgo overnight.</p>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg/1280px-No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg" alt="Piso de la Bolsa de Nueva York">
+      <figcaption>Piso de la NYSE. El cash cerró el viernes con amplias subas; el fin de semana el precio relevante es el de cierre y el spot de cripto.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">27.850</td>
+        <td class="num up">+1,5%</td>
+        <td class="num">27.400</td>
+        <td class="num">28.200</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.310</td>
+        <td class="num up">+1,4%</td>
+        <td class="num">7.200</td>
+        <td class="num">7.380</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.660</td>
+        <td class="num up">+0,3%</td>
+        <td class="num">3.600</td>
+        <td class="num">3.720</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">81,0</td>
+        <td class="num up">+0,2%</td>
+        <td class="num">79,50</td>
+        <td class="num">82,50</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">47.000</td>
+        <td class="num up">+5,5%</td>
+        <td class="num">45.500</td>
+        <td class="num">48.500</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Referencias de cierre de viernes y niveles de spot/futuros overnight. Niveles redondeados. Cash del viernes: S&P 500 7.301 (+1,46%), Nasdaq Composite 24.888 (+1,92%). VIX 17,39. BTC ligado a liquidaciones de cortos y beta de equity, no a un evento cripto-específico aislado.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bull">Bull · short squeeze</span>
+    <h3>BTC sube a 47.000; liquidaciones de cortos amplifican el rebote</h3>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bitcoin.svg/1200px-Bitcoin.svg.png" alt="Bitcoin">
+      <figcaption>Bitcoin. El spot recupera 47.000 tras mínimos cerca de 43.800, con liquidaciones de posiciones cortas superiores a 300 millones de dólares en 24 horas.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin operó cerca de 47.000 (+5% a +6% en 24 horas), rebotando desde mínimos de la semana cerca de 43.800. Las liquidaciones de posiciones cortas alcanzaron entre 300 y 350 millones de dólares en el período, según datos de exchanges. Ethereum avanzó cerca de 10%. No se reportó hack, suspensión de retiros ni pérdida de fondos material en Binance, Coinbase u otros exchanges mayores.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[RIESGO DESACTIVADO/BULLISH] táctico en cripto. El movimiento está ligado a beta de equity y squeeze de cortos, no a un catalizador cripto-específico aislado como flujo de ETF extremo o incidente de seguridad.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El rebote de índices tech del viernes redujo la presión de venta. Los cortos acumulados se liquidaron, acelerando la suba. El open interest subió ligeramente con funding positivo. Si BTC pierde 45.500 el squeeze se invierte; sobre 48.500 puede atraer más cobertura de cortos. El canal de ETF mostró un pequeño flujo positivo el viernes que terminó una racha de salidas.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bull">Bull · riesgo desactivado</span>
+    <h3>Equity cierra con tercer día de subas; tech y Anthropic lideran</h3>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Nasdaq_MarketSite_%2851494550508%29.jpg/1280px-Nasdaq_MarketSite_%2851494550508%29.jpg" alt="Nasdaq MarketSite">
+      <figcaption>Nasdaq MarketSite. El Composite avanzó 1,92% en el cierre del viernes, con Anthropic subiendo fuerte antes de su inclusión en el Nasdaq-100.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El S&P 500 cerró en 7.301 (+1,46%), el Nasdaq Composite en 24.888 (+1,92%) y el Dow en 49.575 (+1,23%). Fue el tercer día consecutivo de subas y el mejor tramo de tres sesiones desde abril de 2025. Anthropic avanzó cerca de 13% y superó 2 billones de capitalización. Micron cayó más de 6% pese a superar expectativas, por advertencias de demanda. Todos los sectores del S&P cerraron en verde.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[RIESGO DESACTIVADO/BULLISH] en beta de índices. El mercado ya descontaba un alivio tras la debilidad previa; el cierre confirma el rebote de AI y tech.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El flujo de compra en grandes tech y la inclusión próxima de Anthropic en el Nasdaq-100 sostuvieron el bid. El VIX en 17,39 indica compresión de volatilidad. El 10 años se mantuvo cerca de 5%. Si el lunes el yield supera 5,05% sin soporte de earnings, el upside de múltiplos se limita. Soporte de ES en 7.200; resistencia 7.380.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix</span>
+    <h3>Flujos de ETF de bitcoin terminan racha de salidas; KuCoin bajo sanciones de la UE</h3>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Gold_bullion_bars.jpg/1280px-Gold_bullion_bars.jpg" alt="Barras de oro">
+      <figcaption>Barras de oro. El metal se mantiene estable cerca de 3.660 mientras el cripto lidera el movimiento de riesgo overnight.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Los ETF spot de bitcoin registraron un flujo neto positivo de cerca de 12,5 millones de dólares el viernes, terminando una racha de seis días de salidas que sumó más de 1.100 millones. Ethereum ETFs atrajeron cerca de 48 millones. La UE incluyó a KuCoin en su paquete de sanciones a Rusia; Binance reportó restricciones en transferencias con esa plataforma. Oro cerca de 3.660 y WTI en 81, sin movimiento material.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIXTO] El fin de las salidas de ETF es marginalmente positivo para BTC, pero el monto es pequeño. Las sanciones a KuCoin son regulatorias y no afectan el precio de forma directa en el corto plazo.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El flujo de ETF no fue el driver principal del +5% de BTC; el squeeze de derivados y la beta de equity lo fueron. Las restricciones a KuCoin pueden reducir liquidez marginal en algunos pares, pero el impacto estimado es bajo. Oro actúa como cobertura residual; si el 10 años sube, el long de oro es el leg débil. No hay cambio de régimen en stablecoins.</p>
+  </article>
+
+  <p class="section-label">Volatilidad y liquidez</p>
+  <div class="card">
+    <p>VIX de cierre 17,39 (−14,7%). La volatilidad implícita de equity se comprimió tras el rebote. En cripto, las liquidaciones de cortos de BTC y ETH fueron el principal factor de movimiento overnight; el realized de 24 horas de BTC superó 5%. Liquidez de fin de semana normal en spot. DXY cerca de 106,4. No hay stress de funding en equity. El movimiento de BTC está ligado a liquidaciones y beta de tech, no a un evento de seguridad o flujo extremo de ETF. Asia abre el lunes como referencia temprana.</p>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg" alt="Edificio de la Reserva Federal">
+      <figcaption>Eccles Building. El mercado sigue con yields cerca de 5%; el VIX bajo indica menor precio de cola de equity por ahora.</figcaption>
+    </figure>
+  </div>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · 60%</h3>
+      <p>BTC se mantiene sobre 46.000 y el equity no pierde el cierre de viernes. El squeeze de cortos se consolida y el lunes Asia no abre con gap bajista fuerte.</p>
+      <p>Objetivos: NQ 28.000–28.200; ES 7.340–7.380; BTC 47.500–48.500. XAU estable 3.640–3.680; WTI 80,50–81,80.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Invalidación · 25%</h3>
+      <p>Catalizador: yield del 10 años sobre 5,05% con DXY al alza, o BTC pierde 45.500 con renovada liquidación de largos. Zona de reversión: ES bajo 7.200 y NQ bajo 27.400. Un headline de seguridad en exchange o flujo de ETF negativo fuerte reabre presión en cripto.</p>
+    </div>
+  </div>
+  <p class="muted">Residual ~15%: rango estrecho de fin de semana. El movimiento de Asia el lunes define el gap de apertura de cash.</p>
+
+  <p class="section-label">Nota técnica para algoritmos</p>
+  <div class="note">
+    <p><strong>Régimen:</strong> mean-reversion de índices post-rebote de tres días, con amplificación en cripto por squeeze de derivados. No es trend-following puro. VIX sub-18 desaconseja vender gamma corta de overnight sin hedge de yield o BTC.</p>
+    <p><strong>Ineficiencias explotables:</strong> (1) BTC lidera (+5,5% vs. NQ +1,5%): el canal de liquidaciones de cortos es el driver específico; no tratarlo solo como beta de tech bajo 45.500; (2) flujo de ETF de bitcoin positivo pero pequeño: no es catalizador principal, fade si el precio no sostiene 47.000 con volumen; (3) VIX en 17,39 tras caída fuerte: el precio de cola de equity está barato relativo al realized reciente; (4) gap de Asia el lunes — si BTC no pierde 46.000 y el yield no supera 5,05%, el bid de índices se sostiene.</p>
+  </div>
+
+  <footer>
+    <p>Fuentes: cierres de cash del 18 dic 2026 (S&P 500 7.301, Nasdaq Composite 24.888, VIX 17,39), niveles de spot BTC cerca de 47.000 y datos de liquidaciones de Coinglass y exchanges. Referencias de Reuters, CoinDesk y reportes de mercado. Niveles de soporte/resistencia son zonas técnicas de referencia, no órdenes.</p>
+    <p>No es consejo de inversión. Los escenarios son probabilísticos y pueden invalidarse con un solo movimiento de yields o de liquidaciones en cripto.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
