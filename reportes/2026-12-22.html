@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 22 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="4" style="display:inline-flex;align-items:baseline;gap:2px;background:#a8be48;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">4<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Futuros de Nasdaq ceden por restricciones de chips; BTC cerca de 45.200 con salidas de ETF; crudo sostenido por Hormuz.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −0,7%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −0,2%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −0,8%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,4%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −1,8%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 22 dic 2026</p>
+      <h1>Sesión de martes · futuros de tech ceden tras votación de chips</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Preapertura</strong> · futuros y spot<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Futuros del Nasdaq bajan cerca de 0,7% tras aprobación de restricciones de exportación de chips; BTC opera cerca de 45.200 con salidas de ETF</h2>
+    <p>El cierre del lunes mostró un cuarto día de alzas en índices estadounidenses: S&P 500 cerca de 7.349 (+0,66%), Nasdaq Composite cerca de 25.017 (+0,52%) y Dow cerca de 49.800 (+0,45%). Los futuros de esta mañana operan más débiles, con el Nasdaq 100 cerca de 27.550 (−0,7%) y el S&P 500 cerca de 7.330 (−0,2%), presionados por la votación unánime de la Cámara de Representantes sobre controles de exportación de chips avanzados a China. El WTI cotiza alrededor de 81,80 (+0,4%) sostenido por ataques a buques en Hormuz. El oro opera cerca de 3.600 (−0,8%). Bitcoin se sitúa alrededor de 45.200 (−1,8% en 24 horas), con el índice de miedo y codicia en 12 y salidas netas de ETF spot el lunes. No hay incidente de seguridad nuevo ni material en exchanges mayores en las últimas 12-18 horas. El movimiento de BTC está ligado principalmente a salidas de ETF, liquidaciones de posiciones largas y beta de riesgo, no a un catalizador cripto-específico aislado como un hack.</p>
+    <figure>
+      <img src="https://npr.brightspotcdn.com/dims4/default/2b90a40/2147483647/strip/true/crop/1000x667+0+0/resize/880x587!/quality/90/?url=https%3A%2F%2Fmedia.wbur.org%2Fwp%2F2026%2F12%2FAP26219523193451-1000x667.jpg" alt="Piso de la Bolsa de Nueva York">
+      <figcaption>Piso de la NYSE. El cash del lunes cerró con ganancias; los futuros de esta mañana ceden por las nuevas restricciones de chips.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">27.550</td>
+        <td class="num dn">−0,7%</td>
+        <td class="num">27.200</td>
+        <td class="num">28.000</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.330</td>
+        <td class="num dn">−0,2%</td>
+        <td class="num">7.250</td>
+        <td class="num">7.400</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.600</td>
+        <td class="num dn">−0,8%</td>
+        <td class="num">3.560</td>
+        <td class="num">3.650</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">81,8</td>
+        <td class="num up">+0,4%</td>
+        <td class="num">80,50</td>
+        <td class="num">83,00</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">45.200</td>
+        <td class="num dn">−1,8%</td>
+        <td class="num">44.000</td>
+        <td class="num">46.500</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Referencias de futuros y spot de la mañana. Niveles redondeados. Cash del lunes: S&P 500 7.349 (+0,66%), Nasdaq Composite 25.017 (+0,52%). VIX cerca de 17,7. El movimiento de BTC está ligado de forma explícita a las salidas de ETF del lunes (alrededor de 115-200 millones de dólares según trackers) y a liquidaciones de largos, no únicamente a la beta de acciones tecnológicas. No hay hack o incidente de seguridad material reportado en las últimas horas.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bear">Bear · equity / tech</span>
+    <h3>Cámara aprueba por 331-0 restricciones de exportación de chips de IA; futuros de Nasdaq ceden</h3>
+    <figure>
+      <img src="https://www.reuters.com/resizer/v2/3RAR2IFQ7VODZK5UAHD3KRGEUI.jpg?auth=765f421b18ed65a60d70ee7e0dd8df4c898d69b8b4613f835bd3e8d8c70c917d&height=1005&width=1920&quality=80&smart=true" alt="Capitolio de Estados Unidos">
+      <figcaption>Capitolio de Estados Unidos. La Cámara aprobó el lunes por 331-0 legislación que endurece los controles de exportación de chips avanzados y equipos de fabricación hacia China.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>La Cámara de Representantes votó el lunes 331 a 0 a favor de un paquete de controles de exportación que incorpora medidas de los proyectos AI Overwatch, Chip Security y Match. El Senado lo había aprobado por unanimidad el fin de semana. La legislación exige rastreo de chips, notificaciones al Congreso sobre ventas a China y restricciones a equipos de aliados como ASML. Nvidia cayó más de 4% en el premarket. El proyecto va a la firma del presidente.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEARISH táctico] en beta de tech. El mercado ya descontaba mayor escrutinio tras las investigaciones sobre posibles desvíos de chips de Nvidia; la votación unánime reduce la incertidumbre de corto plazo sobre el texto, pero eleva el riesgo de represalias o de menor acceso a mercados.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>La aprobación aumenta el descuento de riesgo en semiconductores y proveedores de equipos. Los futuros del Nasdaq ceden alrededor de 0,7%. Si el presidente firma rápidamente y no hay escalada comercial adicional, el movimiento puede limitarse; si China responde o se amplían las restricciones a aliados, la presión se extiende a índices más amplios. Soporte de NQ cerca de 27.200; resistencia 28.000.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bear">Bear · cripto</span>
+    <h3>Bitcoin opera cerca de 45.200 tras ceder desde máximos del fin de semana; salidas de ETF y miedo extremo</h3>
+    <figure>
+      <img src="https://www.coindesk.com/api/og/price/bitcoin?at=202612220839&sig=dfd336090b5aa08f" alt="Gráfico de precio de Bitcoin">
+      <figcaption>Bitcoin. El spot cotiza cerca de 45.200, habiendo cedido desde máximos del sábado cerca de 47.400. Índice de miedo y codicia en 12 (miedo extremo).</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin opera cerca de 45.200 (−1,8% en 24 horas), tras haber tocado cerca de 47.400 el sábado. El lunes cerró cerca de 45.050 en Binance (−3,0% en el día UTC). Los ETF spot de Bitcoin registraron salidas netas el lunes estimadas entre 115 y 217 millones de dólares según trackers (Farside y otros), revirtiendo el pequeño ingreso del viernes. Liquidaciones de posiciones largas en futuros superaron los 40 millones de dólares en exchanges principales. El índice de miedo y codicia se mantiene en 12. No hay hack, suspensión de retiros ni pérdida de fondos material reportada en Binance, Coinbase u otros exchanges mayores en las últimas 12-18 horas. El incidente de Binance de octubre (alrededor de 6.300 millones de dólares) ya está cubierto y los retiros fueron restablecidos en noviembre.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEARISH táctico] en cripto. El movimiento está ligado de forma explícita a las salidas de ETF, a la toma de ganancias tras el rebote del fin de semana y a la beta de riesgo general (yields cerca de 5% y aversión previa al PCE), no a un catalizador cripto-específico nuevo como un incidente de seguridad.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Las salidas de ETF reducen la demanda institucional spot. Las liquidaciones de largos en un entorno de baja liquidez por las fiestas amplifican el descenso. Si BTC pierde 44.000 el retroceso puede acelerarse hacia mínimos de diciembre cerca de 40.800; sobre 46.500 puede estabilizarse. El canal de ETF sigue siendo débil en el mes (salidas acumuladas de más de 1.700 millones en diciembre según reportes).</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · energía / metales</span>
+    <h3>WTI cerca de 81,80 por ataques en Hormuz; oro cede con yields elevados</h3>
+    <figure>
+      <img src="https://i.abcnewsfe.com/a/a2ba7c0f-ca21-4cef-948d-3b5e45bb0ee1/iran-3-rt-gmh-260311_1773232975739_hpMain.jpg" alt="Buque con humo en el mar">
+      <figcaption>Buque afectado en el estrecho de Hormuz. Nuevos ataques a tanqueros y bulk carriers se reportaron el domingo, con Irán manteniendo presión sobre el tránsito.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El WTI opera cerca de 81,80 (+0,4%), sostenido por nuevos ataques a buques en el estrecho de Hormuz. UKMTO reportó impactos en un tanquero y un bulk carrier el domingo, con incendios que fueron extinguidos. El bloqueo naval estadounidense continúa, con más de 170 buques redirigidos. El oro cotiza alrededor de 3.600 (−0,8%), presionado por el rendimiento del Treasury a 10 años cerca de 5,01% y expectativas de datos de inflación el miércoles (PCE de noviembre).</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] en commodities. El riesgo geopolítico en Hormuz sostiene el crudo en un rango elevado, pero la oferta alternativa y la baja demanda estacional limitan la suba. El oro sigue correlacionado inversamente con yields reales y el dólar.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Los ataques reducen el flujo efectivo a través de Hormuz y elevan la prima de riesgo de transporte y seguro. Si los incidentes se multiplican o hay interrupción mayor de exportaciones del Golfo, el WTI puede superar 83. Si hay desescalada o mayor protección naval, el precio cede hacia 80,50. El oro depende de la evolución de yields y del PCE del miércoles; un dato más alto puede presionar más el metal.</p>
+  </article>
+
+  <p class="section-label">Volatilidad</p>
+  <p>El VIX cerró el lunes cerca de 17,7, con un leve repunte. En cripto, la volatilidad realizada de BTC se mantiene elevada cerca de 55-60% anualizada en 7 días. El retroceso de BTC desde 47.400 es principalmente por salidas de ETF y liquidaciones de largos, no ligado a un evento cripto-específico como un hack o suspensión de retiros. El mercado de opciones de BTC muestra skew moderado, con puts más caros por debajo de 44.000. La atención se centra en el PCE del miércoles y en la firma de la legislación de chips.</p>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · consolidación con presión en tech</h3>
+      <p>Equity cede parte de las ganancias del lunes en tech pero se estabiliza si no hay represalias inmediatas. BTC oscila entre 44.000 y 46.500, con el flujo de ETF negativo pero no extremo. El WTI se mantiene cerca de 81-83 mientras persistan los incidentes en Hormuz. El oro se estabiliza cerca de 3.580-3.620 a la espera del PCE. Probabilidad estimada: 55%.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Inverso · reanudación de presión</h3>
+      <p>La firma rápida de la ley de chips o una respuesta de China amplifica la caída de tech. BTC pierde 44.000 y se dirige hacia 40.800. Escalada en Hormuz lleva el WTI sobre 83,50. El PCE más alto de lo esperado eleva yields y el oro cede bajo 3.560. Probabilidad estimada: 30%.</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <p class="lbl">Nota técnica</p>
+    <p>Niveles clave para el martes: NQ soporte 27.200 / resistencia 28.000; ES 7.250 / 7.400; BTC 44.000 / 46.500. El mercado opera con volumen moderado por las fiestas. El dato clave es el PCE de noviembre el miércoles a las 08:30 ET (consenso alrededor de 3,7% anual). El mercado ya descontó gran parte del alivio de corto plazo en tech del fin de semana; la sostenibilidad depende de que la legislación de chips no genere represalias inmediatas y de que los flujos institucionales de cripto no vuelvan a ser fuertemente negativos. El movimiento de BTC sigue ligado de forma explícita a las salidas de ETF y no a un incidente de seguridad nuevo.</p>
+  </div>
+
+  <footer>
+    <p>Reporte Diario de Mercado · 22 dic 2026 · Corte ~08:00 ART. Fuentes: cierres de cash, datos de spot/futuros y reportes de mercado. No es consejo de inversión.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
