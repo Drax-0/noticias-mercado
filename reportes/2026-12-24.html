@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 24 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="3" style="display:inline-flex;align-items:baseline;gap:2px;background:#7dcc6a;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">3<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Sesión acortada por Nochebuena; futuros levemente al alza por extensión de tregua comercial EE.UU.-China; crudo sigue bajando; BTC consolida cerca de 47.800.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,2%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,2%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,8%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −0,5%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,5%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 24 dic 2026</p>
+      <h1>Sesión de Nochebuena · cierre temprano</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Preapertura</strong> · futuros y spot<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Futuros de índices levemente al alza en sesión acortada; extensión de tregua comercial EE.UU.-China y caída de crudo apoyan el tono; BTC consolida</h2>
+    <p>El movimiento de los futuros a la mañana es positivo y de bajo rango. Los del Nasdaq 100 operan cerca de 28.190 (+0,2%) y los del S&P 500 cerca de 7.455 (+0,2%). El oro cotiza alrededor de 3.655 (+0,8%) y el WTI cerca de 81,0 (−0,5%), extendiendo la caída de ayer tras comentarios de Trump que descartaron ataques inmediatos a Irán. Bitcoin opera en torno a 47.800 (+1,5% en 24 horas). El movimiento de BTC está ligado a la consolidación posterior al alivio por la investigación de Anthropic sobre protección cuántica, a flujos modestos positivos en ETFs y a la proximidad del vencimiento de opciones, no solo a la beta de tech. No hay incidente de seguridad material nuevo en exchanges mayores en las últimas 12-18 horas. Mercados cierran temprano hoy (1 p.m. ET) y permanecen cerrados el viernes.</p>
+    <figure>
+      <img src="https://media.assettype.com/gulfnews%2F2026-11-30%2F2g04dq5y%2Fnewsml_afp_com_20261130T150249Z_doc_d9373ye.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100" alt="Piso de la NYSE con Santa inflable">
+      <figcaption>Piso de la NYSE con decoración navideña. Sesión acortada por Nochebuena; futuros operan levemente al alza.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">28.190</td>
+        <td class="num up">+0,2%</td>
+        <td class="num">27.900</td>
+        <td class="num">28.400</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.455</td>
+        <td class="num up">+0,2%</td>
+        <td class="num">7.400</td>
+        <td class="num">7.500</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.655</td>
+        <td class="num up">+0,8%</td>
+        <td class="num">3.620</td>
+        <td class="num">3.690</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">81,0</td>
+        <td class="num dn">−0,5%</td>
+        <td class="num">80,20</td>
+        <td class="num">82,00</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">47.800</td>
+        <td class="num up">+1,5%</td>
+        <td class="num">46.500</td>
+        <td class="num">48.800</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Niveles aproximados de futuros y spot a la mañana. Cash del miércoles: S&P 500 ~7.378 (+0,82%), Nasdaq Composite ~25.029 (+1,14%). VIX ~15,6. El movimiento de BTC está ligado a consolidación post-alivio cuántico de Anthropic, flujos de ETFs y vencimiento de opciones, no solo a beta de equity.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bull">Bull · macro / comercio</span>
+    <h3>Extensión de tregua comercial EE.UU.-China impulsa futuros y apoya chips</h3>
+    <figure>
+      <img src="https://www.gulftoday.ae/gulftoday/uploads/images/2026/12/24/1136457.webp" alt="Traders en el piso de la NYSE">
+      <figcaption>Traders en la NYSE. La extensión de la tregua comercial por seis meses reduce el riesgo de nuevas tarifas y apoya el sesgo positivo de los futuros.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Estados Unidos y China extendieron el acuerdo de tregua comercial por seis meses, hasta julio de 2027. El anuncio reduce la probabilidad de escalada arancelaria inmediata. Los futuros de índices operan levemente al alza (+0,2%) tras el cierre positivo de ayer liderado por semiconductores. El PCE de noviembre (3,8% headline, 3,4% core) se publicó ayer y sigue alto, pero el mercado prioriza el alivio comercial en esta sesión de baja liquidez.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BULL] para equity de corto plazo. La reducción de riesgo comercial apoya múltiplos, especialmente en tech, aunque la inflación pegajosa limita el upside.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Menor riesgo de tarifas preserva flujos de comercio y expectativas de demanda de chips. El mercado ya descontaba cierta tensión; la extensión genera alivio marginal. Soporte de NQ cerca de 27.900; resistencia 28.400. Liquidez baja por Nochebuena amplifica movimientos pequeños.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bear">Bear · energía</span>
+    <h3>Crudo WTI sigue bajando cerca de 81 tras descartar ataque inmediato a Irán</h3>
+    <figure>
+      <img src="https://images.moneycontrol.com/static-mcnews/2026/11/20261106041843_crude-oil-price.png" alt="Bomba de petróleo al atardecer">
+      <figcaption>Bomba de petróleo. El WTI continúa la caída iniciada ayer después de que Trump descartara planes inmediatos de ataque a Irán.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El WTI opera cerca de 81 (−0,5% hoy, tras caída superior al 3% ayer). Trump reiteró que no hay plan inmediato de ataque a Irán, reduciendo la prima de riesgo geopolítico de corto plazo. Brent también retrocede. Inventarios de EE.UU. y la ausencia de interrupción inmediata en el Golfo pesan sobre el precio.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEAR] para crudo de corto plazo. La caída alivia presión inflacionaria y apoya el sesgo risk-on en equity.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Menor probabilidad percibida de disrupción de suministro reduce la demanda de cobertura. Los ataques previos mantienen un piso relativo. Soporte de WTI cerca de 80,20; resistencia 82,00. El movimiento interactúa positivamente con el alivio comercial para equity.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · cripto</span>
+    <h3>Bitcoin consolida cerca de 47.800 tras alivio cuántico y flujos de ETFs; vencimiento de opciones mañana</h3>
+    <figure>
+      <img src="https://thumbs.dreamstime.com/b/shiny-gold-bitcoin-coin-stacked-other-coins-set-against-dark-background-red-green-candlestick-charts-illustrating-435683730.jpg" alt="Monedas de Bitcoin con gráfico">
+      <figcaption>Bitcoin. El spot consolida tras el alivio parcial por investigación de Anthropic y con vencimiento de opciones de ~10.000 millones de dólares el 25 de diciembre.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>BTC opera cerca de 47.800 (+1,5% en 24h). El precio se estabiliza después del rally impulsado por la investigación de Anthropic sobre defensa contra computación cuántica. Flujos de ETFs de spot fueron positivos en ~20 millones el 23 de diciembre (primer día positivo en varios). Mañana vence un volumen importante de opciones (~10.000 millones de dólares notional en Deribit). Sentimiento sigue en Extreme Fear. No hay hack o incidente de seguridad material en exchanges mayores en las últimas 12-18 horas. El movimiento es específico de cripto (alivio de temor cuántico residual + posicionamiento de derivados), no solo beta de tech.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] para BTC de corto plazo. Consolidación con sesgo ligeramente positivo por flujos y alivio previo, pero vencimiento de opciones y liquidez baja pueden generar movimientos bruscos.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El alivio de percepción de riesgo cuántico se mantiene, y los flujos de ETFs aportan soporte marginal. El vencimiento de opciones puede forzar ajustes de cobertura en mercado delgado. Soporte cerca de 46.500; resistencia 48.800. El mercado ya descontaba parte del temor previo; no hay catalizador nuevo de shock.</p>
+  </article>
+
+  <p class="section-label">Volatilidad</p>
+  <p>El VIX opera cerca de 15,6, en zona normal-baja. La volatilidad implícita de equity se mantiene contenida en sesión acortada y de baja liquidez. En cripto, la volatilidad de BTC es moderada en consolidación, ligada a posicionamiento de derivados y alivio residual de temores cuánticos de Anthropic, no solo a beta de tech. En crudo, la caída reduce algo la volatilidad geopolítica de corto plazo. Rango esperado hoy: NQ 27.900-28.400, BTC 46.500-48.800. Liquidez baja puede ampliar movimientos en caso de headlines.</p>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · rango acotado en sesión delgada</h3>
+      <p>Sin headlines nuevos, los futuros se mantienen en rango estrecho hasta el cierre temprano. NQ cerca de 28.000-28.300. BTC consolida entre 47.000 y 48.500. WTI estabiliza cerca de 80,5-81,5. Probabilidad estimada: 65%.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Alternativo · movimiento por liquidez o headline residual</h3>
+      <p>Un headline sobre Irán o China, o ajustes por vencimiento de opciones en BTC, genera movimiento amplificado por baja liquidez. NQ cae hacia 27.700 o sube a 28.500. BTC rompe 46.500 o 48.800. WTI rebotaría si reaparecen tensiones. Probabilidad estimada: 25%.</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <p class="lbl">Nota técnica</p>
+    <p>Los futuros de NQ y ES operan en rangos estrechos tras el cierre positivo del miércoles. El soporte de NQ en 27.900 es clave en esta sesión; una ruptura limpia abriría hacia 27.600. En BTC, el nivel de 48.800 es resistencia de corto plazo; el consolidado es consistente con vencimiento de opciones y liquidez baja. El mercado ya descontaba inflación elevada; el alivio comercial y de crudo domina el sesgo de hoy. Cierre temprano a la 1 p.m. ET; mercados cerrados el viernes.</p>
+  </div>
+
+  <footer>
+    <p>Reporte Diario de Mercado · 24 dic 2026. Datos aproximados de futuros y spot a la mañana. Fuentes: Reuters, Bloomberg, Yahoo Finance, CoinGlass y reportes de mercado. No es consejo de inversión. Para uso institucional interno.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
