@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 25 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="3" style="display:inline-flex;align-items:baseline;gap:2px;background:#5dd47a;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">3<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Mercados cerrados por Navidad; BTC se acerca a 50.000 con alivio de tensiones y liquidaciones de cortos; oro y crudo estables.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,5%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,7%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,4%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −0,4%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +4,5%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 25 dic 2026</p>
+      <h1>Sesión de viernes · mercados cerrados por Navidad</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Mercados cerrados</strong> · futuros y spot<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Mercados cerrados por Navidad; BTC se acerca a 50.000 con alivio de tensiones y liquidaciones de cortos</h2>
+    <p>Los mercados de futuros de índices y cash de EE.UU. y Europa están cerrados por el feriado de Navidad. Los últimos niveles de futuros muestran NQ cerca de 28.272 (+0,5% en la sesión previa) y ES cerca de 7.494 (+0,7%). El oro cotiza alrededor de 3.640 (+0,4%) y el WTI cerca de 80,9 (−0,4%), tras el alivio de tensiones en Medio Oriente y un aumento inesperado de inventarios de crudo. Bitcoin opera en torno a 49.800 (+4,5% en 24 horas), acercándose a 50.000 por primera vez en dos semanas. El movimiento de BTC está ligado de forma explícita a la caída del petróleo, el rebote de acciones tecnológicas, el alivio de preocupaciones cuánticas tras notas de Anthropic y liquidaciones de posiciones cortas de más de 100 millones de dólares, no solo a la beta de tech. No hay incidente de seguridad material nuevo en exchanges mayores en las últimas 12-18 horas. El residual del hack de Binance de octubre no es el driver principal del día.</p>
+    <figure>
+      <img src="https://media.gettyimages.com/id/2309853036/de/foto/new-york-new-york-traders-work-on-the-floor-of-the-new-york-stock-exchange-during-morning.jpg?s=594x594&w=0&k=20&c=0u3DAY73Z8yy8ux_xgyXfnc4-5KlPnmWPyumb1Epg1s=" alt="Piso de la NYSE">
+      <figcaption>Piso de la NYSE. Los mercados de cash y futuros de índices permanecen cerrados el 25 de diciembre por Navidad.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">28.272</td>
+        <td class="num up">+0,5%</td>
+        <td class="num">28.000</td>
+        <td class="num">28.500</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.494</td>
+        <td class="num up">+0,7%</td>
+        <td class="num">7.400</td>
+        <td class="num">7.550</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.640</td>
+        <td class="num up">+0,4%</td>
+        <td class="num">3.600</td>
+        <td class="num">3.680</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">80,9</td>
+        <td class="num dn">−0,4%</td>
+        <td class="num">79,50</td>
+        <td class="num">82,00</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">49.800</td>
+        <td class="num up">+4,5%</td>
+        <td class="num">48.500</td>
+        <td class="num">50.500</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Niveles aproximados de futuros y spot a la mañana. Cash del jueves (sesión acortada): S&P 500 ~7.431 (+0,7%), Nasdaq Composite ~25.187 (+0,6%). VIX ~14,8. El movimiento de BTC está ligado a liquidaciones de cortos, alivio de petróleo y notas sobre criptografía cuántica, no solo a beta de equity. No hay hack o incidente de seguridad material nuevo en las últimas horas.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bull">Bull · cripto</span>
+    <h3>Bitcoin se acerca a 50.000 con liquidaciones de cortos y alivio de tensiones</h3>
+    <figure>
+      <img src="https://cdn.sanity.io/images/s3y3vcno/production/d2f58924f4e8e51193b351b7b4f798fd6d2a9935-1504x832.png?auto=format&fit=crop&crop=focalpoint&w=1200&h=675&q=75" alt="Gráfico de Bitcoin">
+      <figcaption>Bitcoin. El precio se acerca a 50.000 en Navidad, con liquidaciones de posiciones cortas y alivio de preocupaciones por petróleo y criptografía.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin cotiza cerca de 49.800, con un alza de aproximadamente 4,5% en 24 horas y un máximo intradía cerca de 50.200. Las liquidaciones de posiciones cortas superaron los 100-200 millones de dólares en cripto en las últimas horas. El movimiento se extiende desde el martes, cuando Anthropic publicó notas sobre un upgrade de Bitcoin para protegerse de computadoras cuánticas, juzgando sólida la criptografía de respaldo. También contribuyen la caída del petróleo y el rebote de acciones tecnológicas. Flujos de ETF spot fueron positivos en la víspera de Navidad (cerca de 282 millones de dólares). No hay incidente de seguridad, hack o suspensión de retiros material en Binance, Coinbase u otros exchanges mayores en las últimas 12-18 horas.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BULL] para cripto de corto plazo. El mercado descontaba presión residual por el hack de Binance de octubre y temores cuánticos; el alivio de esos factores y las liquidaciones de cortos impulsan el precio en volumen bajo de feriado.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>La caída del crudo reduce preocupaciones de inflación y da espacio a activos de riesgo. Las liquidaciones de cortos amplifican el movimiento alcista en liquidez baja. El alivio de temores cuánticos reduce el descuento de riesgo en BTC. Soporte cerca de 48.500; resistencia 50.500. El residual del hack de octubre (6.300 millones robados, parte congelada) no es el driver del día.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · regulación</span>
+    <h3>Trump firmará controles de chips a China; extensión de tregua comercial</h3>
+    <figure>
+      <img src="https://cdn.britannica.com/06/77406-050-37596D86/United-States-Capitol-place-Washington-DC-US.jpg" alt="Capitolio">
+      <figcaption>Capitolio de Estados Unidos. El Congreso aprobó controles de exportación de chips de IA y Trump indicó que los firmará.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El presidente Trump indicó que firmará la legislación de controles de exportación de chips avanzados de IA a China, aprobada por el Congreso sin votos en contra. Al mismo tiempo, EE.UU. y China extendieron su tregua comercial por seis meses, hasta julio de 2027. Los futuros de índices cerraron al alza en la sesión acortada del jueves, con el S&P cerca de máximos de seis semanas. Los mercados permanecen cerrados hoy.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] para equity de corto plazo. La extensión de la tregua reduce riesgo de escalada inmediata; los controles de chips añaden incertidumbre para semiconductores en el mediano plazo, pero el mercado ya descontaba cierta presión.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>La tregua comercial sostiene el apetito de riesgo y los futuros. Los controles pueden limitar ventas de Nvidia y pares a China, aumentando el descuento de riesgo en el sector. En liquidez baja de feriado, el momentum alcista de la semana previa prevalece. Soporte de NQ cerca de 28.000; resistencia 28.500.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · commodities</span>
+    <h3>Petróleo cede por alivio de tensiones con Irán e inventarios; oro estable</h3>
+    <figure>
+      <img src="https://images.moneycontrol.com/static-mcnews/2026/12/20261207042402_Gold-Bullion-ETF-Market-Drop.png" alt="Oro y mercados">
+      <figcaption>Oro. El metal se mantiene cerca de 3.640 mientras el petróleo cede por menor tensión geopolítica e inventarios.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El WTI cotiza cerca de 80,9, con una baja de alrededor de 0,4% en la sesión previa, después de que EE.UU. se abstuviera de nuevos ataques a Irán y confirmara que los envíos por el Estrecho de Ormuz se manténían fluidos. Los inventarios de crudo de EE.UU. subieron inesperadamente. El oro opera alrededor de 3.640, levemente al alza, con el dólar más débil. Los mercados de commodities también están en horario reducido o cerrados.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] para commodities. El alivio geopolítico y los inventarios presionan el crudo a la baja; el oro encuentra soporte en el dólar más débil y expectativas de política monetaria, pero permanece bajo presión anual.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Menor riesgo de interrupción de suministro reduce la prima de riesgo en el petróleo. El dólar más débil y la caída del crudo (que alivia inflación) sostienen el oro de forma limitada. Los niveles son aproximados y se basan en cotizaciones de la mañana. Soporte de WTI cerca de 79,50; resistencia 82,00.</p>
+  </article>
+
+  <p class="section-label">Volatilidad</p>
+  <p>La volatilidad implícita permanece baja, con el VIX cerca de 14,8 en el cierre previo. El volumen de feriado es reducido y los mercados de futuros de índices están cerrados hasta el domingo por la noche. El movimiento de BTC de más de 4% en 24 horas ocurre en liquidez baja y está ligado de forma explícita a liquidaciones de cortos, alivio del petróleo y notas sobre criptografía cuántica, no únicamente a la beta de acciones tecnológicas. No hay aumento material de volatilidad por incidentes de seguridad o flujos extremos de ETF en las últimas horas. Los spreads pueden ampliarse al reabrir.</p>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · 65%</h3>
+      <p>Los mercados reabren el domingo/lunes con continuidad del rebote de fin de año. BTC consolida cerca de 49.500-50.500, el oro se mantiene sobre 3.600 y el WTI no rompe 79,50 a la baja de forma sostenida. El VIX permanece bajo 16. Los flujos de ETF de BTC siguen positivos o neutros.</p>
+      <p>Objetivos: NQ 28.300–28.600; ES 7.500–7.560; XAU 3.620–3.680; WTI 80,00–81,50.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Inverso · 35%</h3>
+      <p>Un titular de retaliación china a los controles de chips o una escalada geopolítica genera un gap a la baja al reabrir. BTC pierde 48.500 por liquidaciones de largos o salidas de ETF. El WTI sube por tensiones renovadas. El VIX supera 17.</p>
+      <p>Objetivos: NQ 27.800–28.100; ES 7.400–7.450; XAU 3.580–3.630; WTI 81,50–83,00.</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <p class="lbl">Nota técnica</p>
+    <p>El NQ tiene soporte en 28.000 y resistencia en 28.500. El ES opera entre 7.400 y 7.550. El oro se mantiene entre 3.600 y 3.680. El WTI tiene soporte en 79,50 y resistencia en 82,00. BTC tiene soporte en 48.500 y resistencia en 50.500; el nivel 50.000 es psicológico clave en volumen bajo. Los niveles son aproximados y se basan en cotizaciones de la mañana y cierres previos. El movimiento de BTC está ligado de forma explícita a las liquidaciones de cortos, el alivio del petróleo y el residual de preocupaciones cuánticas, no únicamente a la beta de acciones tecnológicas.</p>
+  </div>
+
+  <footer>
+    <p>Reporte Diario de Mercado · 25 dic 2026 · Corte matutino · No es consejo de inversión. Datos aproximados de fuentes públicas.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
