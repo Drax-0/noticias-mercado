@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 26 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="3" style="display:inline-flex;align-items:baseline;gap:2px;background:#7dcc6a;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">3<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Mercados cerrados por Navidad; BTC retrocede desde el toque de 50.000; incidente de Coinbase en efectivo corporativo contenido.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,46%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,71%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,39%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,30%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −2,0%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 26 dic 2026</p>
+      <h1>Sesión de Navidad · mercados cerrados</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Mercados cerrados</strong> · futuros y spot<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Mercados cerrados por Navidad; BTC retrocede desde el toque de 50.000 tras inflows de ETF; Coinbase reporta bug en efectivo corporativo</h2>
+    <p>Los mercados de cash de EE.UU. permanecen cerrados el 25 y 26 de diciembre. El último cierre relevante fue el de Nochebuena (sesión acortada a la 1 p.m. ET). Los futuros del Nasdaq 100 cerraron cerca de 28.272 (+0,46%) y los del S&P 500 cerca de 7.494 (+0,71%), sostenidos por la extensión de la tregua comercial EE.UU.-China. El oro spot cotiza alrededor de 3.639 (+0,39% en el último día de operación) y el WTI cerca de 80,93 (+0,30%). Bitcoin opera en torno a 49.000 (−2,0% en 24 horas), tras tocar cerca de 50.200 en Navidad. El movimiento de BTC está ligado a un evento cripto-específico (toque de 50.000, inflows de ETF del 24 y posterior retroceso con liquidaciones modestas), no solo a la beta de tech. Un bug en Coinbase permitió la extracción de efectivo corporativo estimado en 80-86 millones de dólares; los fondos de clientes no fueron afectados.</p>
+    <figure>
+      <img src="https://images.mktw.net/im-84333710?width=1260&height=875" alt="Señal de cerrado frente a la NYSE con árbol de Navidad">
+      <figcaption>Señal de cerrado frente a la NYSE. Los mercados de cash permanecen cerrados el 25 y 26 de diciembre; el precio relevante es el cierre de Nochebuena y el spot de activos que operan.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">28.272</td>
+        <td class="num up">+0,46%</td>
+        <td class="num">28.000</td>
+        <td class="num">28.500</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.494</td>
+        <td class="num up">+0,71%</td>
+        <td class="num">7.400</td>
+        <td class="num">7.550</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.639</td>
+        <td class="num up">+0,39%</td>
+        <td class="num">3.600</td>
+        <td class="num">3.680</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">80,93</td>
+        <td class="num up">+0,30%</td>
+        <td class="num">80,00</td>
+        <td class="num">82,00</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">49.000</td>
+        <td class="num dn">−2,0%</td>
+        <td class="num">48.000</td>
+        <td class="num">50.500</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Referencias de cierre de Nochebuena (24 dic) y spot actual. Niveles redondeados. El movimiento de BTC está ligado al toque de 50.000 en Navidad, inflows de ETF spot del 24 (~282 millones) y posterior retroceso con liquidaciones, no solo a beta de equity. VIX de cierre ~14,8.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag bull">Bull · macro / comercio</span>
+    <h3>Cierre constructivo de Nochebuena tras extensión de tregua EE.UU.-China</h3>
+    <figure>
+      <img src="https://m.economictimes.com/thumb/msid-136987927,width-1600,height-900,resizemode-4,imgsize-278412/is-the-stock-market-open-on-christmas-eve-2026-nyse-and-nasdaq-close-at-1-pm-before-christmas-break-early-trading-hours-and-holiday-schedule-explained.jpg" alt="Piso de la NYSE decorado por Navidad con cierre temprano">
+      <figcaption>Piso de la NYSE en sesión de Nochebuena. El cierre temprano del 24 fue constructivo, sostenido por la extensión de la tregua comercial.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Estados Unidos y China extendieron el acuerdo de tregua comercial por seis meses, hasta julio de 2027. El anuncio, junto con la recuperación de semiconductores, permitió que NQ cerrara cerca de 28.272 y ES cerca de 7.494 en la sesión acortada del 24. No hubo operaciones de cash el 25 ni el 26. Los yields del 10 años se mantuvieron cerca de 5,03%.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BULL] táctico para equity de corto plazo. La reducción de riesgo comercial apoya el sesgo de fin de año, aunque la liquidez del fin de semana es baja.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Menor riesgo de tarifas preserva expectativas de demanda de chips y reduce la prima de incertidumbre. El mercado ya descontaba cierta tensión; la extensión genera alivio marginal. Soporte de NQ cerca de 28.000; resistencia 28.500. El fin de semana no hay cash; el gap de reapertura el domingo por la noche dependerá de headlines residuales.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · cripto</span>
+    <h3>BTC toca 50.000 en Navidad y retrocede; inflows de ETF del 24 y liquidaciones modestas</h3>
+    <figure>
+      <img src="https://images.pexels.com/photos/38672897/pexels-photo-38672897/free-photo-of-bitcoin-coin-with-financial-trading-chart.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Moneda de Bitcoin frente a gráfico de trading">
+      <figcaption>Bitcoin. El precio tocó cerca de 50.200 el 25 de diciembre y retrocedió hacia 49.000 el 26, con liquidaciones modestas de posiciones largas.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin tocó cerca de 50.200 el 25 de diciembre, su nivel más alto desde el 10 de diciembre, impulsado por inflows netos de ETF spot de aproximadamente 282 millones de dólares el 24 y liquidaciones de cortos. El 26 retrocedió hacia 49.000 (−2% en 24 horas). Las liquidaciones totales en cripto fueron modestas (decenas de millones en longs). No hubo hack mayor; el movimiento es específico del mercado cripto (toque de resistencia psicológica, flujos de ETF y mean-reversion en baja liquidez).</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] para BTC. El toque de 50.000 fue constructivo de corto plazo, pero el retroceso y el Fear & Greed en extremo miedo limitan el upside inmediato. No lidera el risk-on de equity.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Los inflows de ETF del 24 generaron bid en Navidad, amplificado por liquidez baja y liquidaciones de cortos. El retroceso del 26 es mean-reversion tras el toque de 50.000, con liquidaciones de longs modestas. El canal de beta de tech es secundario. Soporte 48.000; resistencia 50.500. Si pierde 48.000 con volumen, el residual de octubre (Binance) puede reaparecer en el margen.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bear">Bear · seguridad</span>
+    <h3>Bug en Coinbase permite extracción de efectivo corporativo estimado en 80-86 millones; fondos de clientes intactos</h3>
+    <figure>
+      <img src="https://www.pymnts.com/wp-content/uploads/2022/10/Coinbase-1.jpg" alt="Fachada del edificio de Coinbase">
+      <figcaption>Edificio de Coinbase. El exchange confirmó que un bug en la plataforma permitió la extracción de efectivo corporativo; los fondos de clientes no fueron afectados.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El 25 de diciembre, Coinbase confirmó que atacantes explotaron un bug en el procesamiento de depósitos y extrajeron una cantidad de efectivo corporativo. Analistas on-chain (MLM, Lookonchain) estimaron el movimiento en 80-86 millones de dólares, principalmente USDC y algo de cbBTC, posteriormente convertido a ETH y DAI. Coinbase declaró que no hubo acceso a sistemas ni a cuentas de clientes, que el bug fue parchado el mismo día y que está persiguiendo la recuperación de fondos. El impacto en precio de BTC fue limitado y se superpuso al retroceso desde 50.000.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BEAR] residual para el sector de exchanges y percepción de controles. No es un evento de pérdida de fondos de clientes ni de suspensión de retiros. El mercado lo absorbió sin gap material en BTC.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El incidente es de efectivo corporativo, no de custody de clientes. La respuesta rápida (parche + declaración) limitó el contagio. BTC no cayó más de lo explicado por el retroceso desde 50.000 y la baja liquidez. No hubo liquidaciones masivas ligadas al evento. El residual es de confianza en controles de exchanges mayores, pero no altera el régimen de precios de corto plazo. Si aparecen más detalles de montos superiores o impacto en clientes, el sesgo se deteriora.</p>
+  </article>
+
+  <p class="section-label">Volatilidad y liquidez</p>
+  <p>VIX de cierre del 24 ~14,8. La volatilidad implícita de equity permanece contenida. Realized de la semana fue moderada. Liquidez de fin de semana: Asia y Europa operan con volúmenes bajos; el cash de EE.UU. reabre el lunes 28. Spreads de futuros normales en el cierre del 24. DXY contenido. BTC y ETH operan con volúmenes de fin de semana; el retroceso de BTC es específico del toque de 50.000 y flujos de ETF, no amplificación de beta de tech. No hay stress de funding. El incidente de Coinbase no generó liquidaciones materialmente superiores a las del retroceso.</p>
+  <figure>
+    <img src="https://static.vecteezy.com/system/resources/previews/056/318/296/large_2x/a-pile-of-gold-bars-bullions-close-up-photo.jpg" alt="Barras de oro en primer plano">
+    <figcaption>Barras de oro. El spot se mantiene cerca de 3.639 en un año de caída acumulada; el bid de cobertura es residual.</figcaption>
+  </figure>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · 65%</h3>
+      <p>Los mercados reabren el domingo por la noche / lunes sin headline material de China o de exchanges. NQ sostiene 28.000 y ES 7.400. BTC consolida entre 48.500 y 50.000. El oro y el WTI permanecen en rango estrecho. El incidente de Coinbase no escala.</p>
+      <p>Objetivos: NQ 28.200–28.500; ES 7.450–7.550; XAU 3.620–3.670; WTI 80,50–81,50. BTC 48.800–50.200.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Invalidación · 20%</h3>
+      <p>Catalizador: detalle adicional del incidente de Coinbase que involucre fondos de clientes o suspensión, o headline de represalia china por el bill de chips. Zona de reversión: NQ pierde 28.000 y ES pierde 7.400. BTC pierde 48.000 con volumen.</p>
+      <p>En ese caso el residual de seguridad cripto reaparece y el alivio comercial del 24 se diluye. Oro puede actuar como hedge residual.</p>
+    </div>
+  </div>
+  <p class="muted">Residual ~15%: rango estrecho de fin de semana, sin aceptación de nuevos highs. El lunes el movimiento de Asia y la reapertura de EE.UU. deciden el gap.</p>
+
+  <p class="section-label">Nota técnica para algoritmos</p>
+  <div class="note">
+    <p><strong>Régimen:</strong> mean-reversion de fin de año en índices, con residual cripto-específico en BTC (toque de 50.000 + retroceso). No es trend-following puro. Liquidez de fin de semana desaconseja posicionamiento agresivo overnight sin hedge de gap.</p>
+    <p><strong>Ineficiencias explotables:</strong> (1) desacople BTC vs. índices — BTC −2% mientras NQ/ES cerraron en verde el 24: no usarlo como beta del NQ bajo 50.000; (2) incidente de Coinbase contenido — fade de cualquier spike de fear si no aparecen fondos de clientes; (3) oro en rango estrecho — fade de breakouts sin volumen; (4) gap de reapertura del domingo — fade del primer impulso si el volumen no sostiene 28.300 y BTC no recupera 49.500.</p>
+  </div>
+
+  <footer>
+    <p>Reporte Diario de Mercado · 26 dic 2026. Datos aproximados de cierre de Nochebuena y spot. No es consejo de inversión. Fuentes: cierres de futuros, CoinGecko/TradingView para BTC, declaraciones de Coinbase y analistas on-chain.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
