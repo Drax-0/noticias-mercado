@@ -1,1 +1,250 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 27 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="3" style="display:inline-flex;align-items:baseline;gap:2px;background:#7dcc6a;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">3<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Mercados cerrados; BTC consolida cerca de 49.750 tras no sostener 50.000; claims de minas en Hormuz no verificados.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,46%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,71%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,39%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,30%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,8%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 27 dic 2026</p>
+      <h1>Sesión de domingo · mercados cerrados</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Mercados cerrados</strong> · futuros reabren esta noche<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Mercados cerrados el domingo; BTC consolida cerca de 49.750 tras no sostener 50.000; claims de minas en Hormuz no verificados</h2>
+    <p>Los mercados de cash de EE.UU. permanecen cerrados el domingo 27 de diciembre. El último cierre relevante fue el de Nochebuena (sesión acortada). Los futuros del Nasdaq 100 cerraron cerca de 28.272 (+0,46%) y los del S&P 500 cerca de 7.494 (+0,71%). El oro spot cotiza alrededor de 3.640 (+0,4% en el último día de operación) y el WTI cerca de 81,00. Bitcoin opera en torno a 49.750 (+0,8% en 24 horas), tras tocar cerca de 50.200 en Navidad y no sostener el nivel. El movimiento de BTC está ligado a un evento cripto-específico (toque de resistencia psicológica, inflows de ETF del 24 y consolidación en baja liquidez), no solo a la beta de tech. Irán afirma que varios petroleros golpearon minas cerca del Estrecho de Ormuz; Reuters no pudo verificar los reportes.</p>
+    <figure>
+      <img src="https://www.livemint.com/lm-img/img/2026/12/25/original/US_markets_1798177598337_podz_1798177598440_FX8m_27d2e4d1-7953-41e4-b04e-93c62b054349_UpP6.png" alt="NYSE y Nasdaq con decoración navideña y calendario de mercados cerrados">
+      <figcaption>Fachada de la NYSE y Nasdaq con decoración navideña. Los mercados de cash permanecen cerrados el domingo; los futuros reabren a las 18:00 ET.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">28.272</td>
+        <td class="num up">+0,46%</td>
+        <td class="num">28.000</td>
+        <td class="num">28.500</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.494</td>
+        <td class="num up">+0,71%</td>
+        <td class="num">7.400</td>
+        <td class="num">7.550</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.640</td>
+        <td class="num up">+0,40%</td>
+        <td class="num">3.600</td>
+        <td class="num">3.680</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">81,00</td>
+        <td class="num up">+0,10%</td>
+        <td class="num">80,00</td>
+        <td class="num">82,00</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">49.750</td>
+        <td class="num up">+0,8%</td>
+        <td class="num">48.500</td>
+        <td class="num">50.500</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Referencias de cierre de Nochebuena (24 dic) y spot actual. Niveles redondeados. El movimiento de BTC está ligado al toque de 50.000 en Navidad, inflows de ETF spot del 24 (~282 millones) y consolidación posterior, no solo a beta de equity. VIX de cierre ~14,8.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag mix">Mix · energía</span>
+    <h3>Irán afirma que petroleros golpearon minas cerca de Ormuz; reportes no verificados</h3>
+    <figure>
+      <img src="https://i.guim.co.uk/img/media/38cf6c604a6bdc34146bed60f21816998a1f7bf8/0_134_2000_1200/master/2000.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=2843a8fa285f68f33728d672b10dfe93" alt="Petrolero con humo y fuego en el mar">
+      <figcaption>Imagen de archivo de un petrolero en el Golfo. Irán reportó incidentes con minas cerca de Ormuz; no hay verificación independiente.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El sábado 26 de diciembre, medios estatales iraníes (IRGC, IRNA) afirmaron que cuatro o más petroleros golpearon minas navales cerca del Estrecho de Ormuz mientras intentaban rutas no autorizadas. Reuters no pudo verificar los reportes. No hay confirmación de agencias marítimas independientes como UKMTO sobre minas específicas. El WTI cotiza cerca de 81,00 en futuros continuos.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] para el crudo. Los claims generan headline de riesgo de suministro, pero la falta de verificación y la baja liquidez del fin de semana limitan el impacto inmediato. El mercado ya descontaba tensiones residuales en la región.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Si se confirman interrupciones de tránsito, el bid en WTI puede fortalecerse por riesgo de suministro. Hasta ahora, el precio permanece en rango. Soporte 80,00; resistencia 82,00. La reapertura de futuros esta noche (18:00 ET) será el primer test real del headline.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · cripto</span>
+    <h3>BTC consolida cerca de 49.750 tras no sostener 50.000; residual de inflows de ETF y liquidez baja</h3>
+    <figure>
+      <img src="https://img.magnific.com/free-photo/recession-banking-statistics-bad-street_1150-1720.jpg?semt=ais_hybrid&w=740&q=80" alt="Gráfico de trading de Bitcoin en pantalla">
+      <figcaption>Gráfico de precios de Bitcoin. El nivel 50.000 no se sostuvo; el precio consolida en torno a 49.750 con volúmenes de fin de semana.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin tocó cerca de 50.200 el 25 de diciembre, impulsado por inflows netos de ETF spot de aproximadamente 282 millones de dólares el 24. El 26 retrocedió y el 27 consolida cerca de 49.750 (+0,8% en 24 horas). El índice de Fear & Greed permanece en extremo miedo. No hubo nuevo incidente de seguridad material que moviera el precio más de 2%. El movimiento es específico del mercado cripto (resistencia psicológica, flujos de ETF y mean-reversion en baja liquidez).</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] para BTC. El toque de 50.000 fue constructivo de corto plazo, pero la incapacidad de sostenerlo y el sentimiento de extremo miedo limitan el upside inmediato. No lidera el risk-on de equity.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Los inflows de ETF del 24 generaron bid en Navidad, amplificado por liquidez baja. La consolidación actual es mean-reversion tras el toque de resistencia. El canal de beta de tech es secundario. Soporte 48.500; resistencia 50.500. Si pierde 48.500 con volumen, el residual de confianza en exchanges puede reaparecer en el margen.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · macro</span>
+    <h3>Bill de exportación de chips pendiente de firma; Fed minutes el miércoles</h3>
+    <figure>
+      <img src="https://static.seekingalpha.com/cdn/s3/uploads/getty_images/668083870/image_668083870.jpg?io=getty-c-og" alt="Hombre sosteniendo papel con texto JUST THE FACTS">
+      <figcaption>Imagen ilustrativa de datos de mercado. El bill de chips permanece sin firma; los minutos de la Fed se publican el miércoles.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El presidente Trump afirmó que firmará el bill de restricciones a exportaciones de chips avanzados a China, pero no lo había firmado al domingo por la mañana. Los minutos de la reunión de diciembre de la Fed se publican el miércoles 30. El mercado descuenta alta probabilidad de otro aumento de tasas en enero. Los yields del 10 años se mantienen cerca de 5,03%.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] para equity de corto plazo. La extensión previa de la tregua comercial apoya, pero el bill de chips y la trayectoria de tasas generan incertidumbre residual de fin de año.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>La firma del bill podría generar presión en semiconductores al reabrir. Los minutos de la Fed pueden confirmar o matizar el sesgo de más alzas. El mercado ya descontaba cierta tensión; el gap de reapertura dependerá de si hay firma o nuevos headlines. Soporte de NQ cerca de 28.000; resistencia 28.500.</p>
+  </article>
+
+  <p class="section-label">Volatilidad y liquidez</p>
+  <p>VIX de cierre del 24 ~14,8. La volatilidad implícita de equity permanece contenida. Realized de la semana fue moderada. Liquidez de fin de semana: Asia y Europa operan con volúmenes bajos; el cash de EE.UU. reabre el lunes 28. Spreads de futuros normales en el cierre del 24. DXY contenido. BTC y ETH operan con volúmenes de fin de semana; el movimiento de BTC es específico del toque de 50.000 y flujos de ETF, no amplificación de beta de tech. No hay stress de funding. Los claims de Ormuz no generaron movimiento material en WTI hasta ahora.</p>
+  <figure>
+    <img src="https://static.vecteezy.com/system/resources/previews/056/318/296/large_2x/a-pile-of-gold-bars-bullions-close-up-photo.jpg" alt="Barras de oro en primer plano">
+    <figcaption>Barras de oro. El spot se mantiene cerca de 3.640; el bid de cobertura es residual.</figcaption>
+  </figure>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · 65%</h3>
+      <p>Los futuros reabren esta noche sin headline material adicional de Ormuz o de chips. NQ sostiene 28.000 y ES 7.400. BTC consolida entre 48.800 y 50.200. El oro y el WTI permanecen en rango estrecho.</p>
+      <p>Objetivos: NQ 28.200–28.500; ES 7.450–7.550; XAU 3.620–3.670; WTI 80,50–81,50. BTC 49.000–50.200.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Invalidación · 20%</h3>
+      <p>Catalizador: verificación de interrupción material en Ormuz o firma del bill de chips con represalia china. Zona de reversión: NQ pierde 28.000 y ES pierde 7.400. BTC pierde 48.500 con volumen.</p>
+      <p>En ese caso el residual de riesgo geopolítico o de chips reaparece. Oro puede actuar como hedge residual.</p>
+    </div>
+  </div>
+  <p class="muted">Residual ~15%: rango estrecho de fin de semana, sin aceptación de nuevos highs. La reapertura de esta noche y el lunes deciden el gap.</p>
+
+  <p class="section-label">Nota técnica para algoritmos</p>
+  <div class="note">
+    <p><strong>Régimen:</strong> mean-reversion de fin de año en índices, con residual cripto-específico en BTC (toque de 50.000 + consolidación). No es trend-following puro. Liquidez de fin de semana desaconseja posicionamiento agresivo overnight sin hedge de gap.</p>
+    <p><strong>Ineficiencia:</strong> los claims de Ormuz y el bill de chips pendiente no están plenamente descontados en el rango actual de WTI y NQ. La reapertura a las 18:00 ET es el punto de observación.</p>
+    <p><strong>Niveles clave:</strong> NQ 28.000 / 28.500; ES 7.400 / 7.550; WTI 80,00 / 82,00; BTC 48.500 / 50.500. El movimiento de BTC no está ligado únicamente a beta de tech.</p>
+  </div>
+
+  <footer>
+    <p>Reporte Diario de Mercado · 27 dic 2026. Datos aproximados de cierre de Nochebuena y spot. No es consejo de inversión. Fuentes: cotizaciones públicas, reportes de agencias y on-chain.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
