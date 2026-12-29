@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Reporte Diario de Mercado · 29 dic 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0e1116;
+    color: #e6edf3;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 56px; }
+  .mast {
+    display: flex; justify-content: space-between; gap: 18px; align-items: flex-end;
+    border-bottom: 1px solid #2a3340; padding-bottom: 14px; margin-bottom: 22px;
+  }
+  .kicker { color: #d4a017; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; font-weight: 700; margin: 0 0 6px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; line-height: 1.15; }
+  .meta { color: #8b97a6; font-size: 12px; text-align: right; min-width: 220px; }
+  .meta strong { color: #e6edf3; font-weight: 600; }
+  .lead {
+    background: #161b22; border: 1px solid #2a3340; border-left: 4px solid #d4a017;
+    padding: 18px 18px 8px; margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 26px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 18px; }
+  p { margin: 0 0 12px; }
+  .muted { color: #8b97a6; }
+  figure { margin: 12px 0 14px; }
+  figure img {
+    width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #2a3340; display: block; background: #0e1116;
+  }
+  figcaption { color: #8b97a6; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #161b22; margin: 8px 0 22px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #8b97a6; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; padding: 10px 10px; border-bottom: 1px solid #2a3340; }
+  td { padding: 10px; border-bottom: 1px solid #2a3340; font-size: 14px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: #3dd68c; font-weight: 650; }
+  .dn { color: #f07178; font-weight: 650; }
+  .section-label { color: #d4a017; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin: 6px 0 10px; font-weight: 700; }
+  .card {
+    background: #161b22; border: 1px solid #2a3340; border-radius: 6px;
+    padding: 16px; margin-bottom: 14px;
+  }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; padding: 3px 8px; border-radius: 3px; margin-bottom: 8px; }
+  .tag.bull { background: rgba(61,214,140,0.15); color: #3dd68c; }
+  .tag.bear { background: rgba(240,113,120,0.15); color: #f07178; }
+  .tag.mix { background: rgba(122,162,247,0.15); color: #7aa2f7; }
+  .lbl { color: #8b97a6; font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; margin: 10px 0 2px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+  .scen { background: #161b22; border: 1px solid #2a3340; border-radius: 6px; padding: 16px; }
+  .scen.base { border-top: 3px solid #3dd68c; }
+  .scen.inv { border-top: 3px solid #f07178; }
+  .note {
+    border: 1px dashed #2a3340; background: #161b22; padding: 16px; border-radius: 6px; margin: 8px 0 22px;
+  }
+  footer { border-top: 1px solid #2a3340; padding-top: 14px; color: #8b97a6; font-size: 12px; }
+  a { color: #d4a017; }
+  @media (max-width: 720px) {
+    .mast, .grid { display: block; }
+    .meta { text-align: left; margin-top: 10px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 21px; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&display=swap" rel="stylesheet"></head>
+<body>
+<div id="scorebar" style="position:fixed;top:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:140px 1fr 140px;align-items:center;background:#161b22;color:#e6edf3;border-bottom:1px solid #2a3340;padding:12px 18px;font:18px Outfit,Segoe UI,Helvetica,Arial,sans-serif;">
+  <a href="../index.html" style="color:#eceae6;text-decoration:none;font-size:14px;letter-spacing:.02em;">← Reportes</a>
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+    <span data-score="3" style="display:inline-flex;align-items:baseline;gap:2px;background:#7ac85a;color:#121417;border-radius:4px;padding:7px 11px;font-weight:700;font-size:22px;">3<small style="font-size:13px;font-weight:500;opacity:.75;">/10</small></span>
+    <span style="max-width:640px;line-height:1.3;">Futuros de índices se estabilizan tras strike a Cuba; BTC recupera hacia 48.700 con inflows de ETF y residual de Mt. Gox.</span>
+  </div>
+  <span></span>
+</div>
+<style>body{padding-top:68px;}</style>
+<nav id="tv-static" aria-label="TradingView" style="position:fixed;right:16px;top:88px;z-index:30;width:148px;display:flex;flex-direction:column;gap:8px;font-family:Segoe UI,Helvetica,Arial,sans-serif;">
+  <p style="margin:0 0 2px;color:#8b97a6;font-size:11px;letter-spacing:.06em;text-transform:uppercase;">Tradingview: Gráficos</p>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3ANQ1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">NQ</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Nasdaq</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −0,2%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=CME_MINI%3AES1!" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ES</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">S&P 500</span><span style="display:block;margin-top:8px;color:#f07178;font-size:14px;">↓ −0,1%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AGOLD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">ORO</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Oro</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,3%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=TVC%3AUSOIL" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">WTI</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Crudo</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +1,0%</span></a>
+  <a href="https://www.tradingview.com/chart/?symbol=BITSTAMP%3ABTCUSD" target="_blank" rel="noopener" style="display:block;text-decoration:none;background:#1c232d;border:1px solid #314050;border-radius:10px;padding:10px 12px;color:#e6edf3;"><span style="display:block;font-size:13px;letter-spacing:.08em;">BTC</span><span style="display:block;margin-top:2px;color:#8b97a6;font-size:12px;">Bitcoin</span><span style="display:block;margin-top:8px;color:#3dd68c;font-size:14px;">↑ +0,7%</span></a>
+</nav>
+
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <p class="kicker">Reporte Diario de Mercado · 29 dic 2026</p>
+      <h1>Sesión de martes · estabilización tras el strike a Cuba</h1>
+    </div>
+    <div class="meta">
+      Corte ~08:00 ART / 07:00 ET<br>
+      <strong>Futuros y spot</strong> · preapertura<br>
+      No es consejo de inversión
+    </div>
+  </header>
+
+  <section class="lead">
+    <h2>Futuros de índices se estabilizan cerca de los niveles de cierre; BTC recupera hacia 48.700 con inflows de ETF tras la baja del lunes por el strike a Cuba</h2>
+    <p>Los futuros del Nasdaq 100 operan cerca de 28.120 (−0,2%) y los del S&P 500 cerca de 7.470 (−0,1%). El WTI cotiza alrededor de 80,90 (+1,0%) y el oro cerca de 3.615 (+0,3%). Bitcoin opera en torno a 48.700 (+0,7% en 24 horas), recuperando gran parte de la baja del lunes que lo llevó hacia 47.700. El movimiento de BTC está ligado de forma explícita a residual de risk-off por el strike a Cuba más inflows de ETF spot (~148 millones el 28 de diciembre) y el overhang residual de la transferencia de Mt. Gox, no solo a la beta de tech. El dólar se mantiene estable y el 10 años cerca de 5,04%. Odds de un hike de 25 bp en la reunión de enero de la Fed superan el 85%.</p>
+    <figure>
+      <img src="https://virginiabusiness.com/files/1/2026/12/2026-12-28T210833Z_4_LYNXMPEMBR0OJ_RTROPTP_4_USA-STOCKS.jpg" alt="Operadores en el piso de la NYSE">
+      <figcaption>Operadores en el piso de la NYSE. Los futuros se estabilizan en la última semana del año tras el residual del strike a Cuba y los curbs de chips.</figcaption>
+    </figure>
+  </section>
+
+  <p class="section-label">Tabla de apertura</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Activo</th>
+        <th class="num">Precio aprox.</th>
+        <th class="num">Var. sesión / 24h</th>
+        <th class="num">Soporte</th>
+        <th class="num">Resistencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>NQ</td>
+        <td class="num">28.120</td>
+        <td class="num dn">−0,2%</td>
+        <td class="num">28.000</td>
+        <td class="num">28.300</td>
+      </tr>
+      <tr>
+        <td>ES</td>
+        <td class="num">7.470</td>
+        <td class="num dn">−0,1%</td>
+        <td class="num">7.440</td>
+        <td class="num">7.500</td>
+      </tr>
+      <tr>
+        <td>XAU/USD</td>
+        <td class="num">3.615</td>
+        <td class="num up">+0,3%</td>
+        <td class="num">3.590</td>
+        <td class="num">3.640</td>
+      </tr>
+      <tr>
+        <td>Crudo WTI</td>
+        <td class="num">80,90</td>
+        <td class="num up">+1,0%</td>
+        <td class="num">80,20</td>
+        <td class="num">81,50</td>
+      </tr>
+      <tr>
+        <td>BTC</td>
+        <td class="num">48.700</td>
+        <td class="num up">+0,7%</td>
+        <td class="num">48.000</td>
+        <td class="num">49.500</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:-12px;font-size:12px;">Referencias de futuros y spot de la mañana. Niveles redondeados. El movimiento de BTC está ligado al residual de risk-off por el strike a Cuba, los inflows de ETF spot y el overhang de Mt. Gox, no solo a beta de equity. VIX de referencia ~15,5.</p>
+
+  <p class="section-label">Crónica · tres eventos</p>
+
+  <article class="card">
+    <span class="tag mix">Mix · geopolitica</span>
+    <h3>Mercados estabilizan tras strike de EE.UU. a Cuba y curbs de chips; residual de risk-off contenido</h3>
+    <figure>
+      <img src="https://static01.nyt.com/images/2026/12/06/multimedia/06biz-overnight-trading-zhtp/06biz-overnight-trading-zhtp-videoSixteenByNineJumbo1600.jpg" alt="Piso de la NYSE con pantallas">
+      <figcaption>Piso de la NYSE. Los futuros de índices operan cerca de planos tras el residual del strike a Cuba y la incertidumbre de export controls de chips.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El residual del strike de precisión de EE.UU. contra instalaciones militares en La Habana y la conversión en ley del Export Controls Modernization Act de 2026 (curbs de chips a China) genera un sesgo mixto. Los futuros de índices operan cerca de planos o levemente a la baja. Asia cerró al alza (KOSPI +2%, Nikkei +1,4%). El mercado ya descontaba cierta tensión; no hay escalada adicional reportada. Odds de hike de 25 bp en enero superan el 85% según FedWatch y Polymarket.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] para equity de corto plazo. El strike agrega residual geopolítico en la última semana del año, pero la falta de escalada y el cierre positivo de Asia limitan la presión. Los curbs de chips mantienen cautela en semis. El mercado ya estaba descontando cierta incertidumbre comercial.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El movimiento de los futuros a la mañana refleja consolidación: NQ y ES cerca de niveles de cierre del lunes. El dólar estable. Si no hay nuevos headlines de Cuba o China, el sesgo puede ser de rango. Soporte de NQ cerca de 28.000; resistencia 28.300.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag bull">Bull · cripto</span>
+    <h3>BTC recupera hacia 48.700 con inflows de ETF de ~148 millones el 28 de diciembre; residual de Mt. Gox y Coinbase exploit</h3>
+    <figure>
+      <img src="https://media.istockphoto.com/id/1154771536/photo/bitcoin-gold-coin-and-defocused-chart-background-virtual-cryptocurrency-concept-bitcoins-on.jpg?s=1024x1024&amp;w=is&amp;k=20&amp;c=LPqGdiHEHlFaR_A1rF5KzT8UIqeVGAbFJJmUEL099cQ=" alt="Moneda de Bitcoin frente a gráfico">
+      <figcaption>Moneda de Bitcoin. El precio recupera hacia 48.700 tras la baja del lunes, apoyado por inflows de ETF y residual de risk-off contenido.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>Bitcoin opera cerca de 48.700 (+0,7% en 24h), recuperando desde el low de ~47.700 del lunes tras el strike a Cuba. US spot Bitcoin ETFs registraron ~148 millones de inflows el 28 de diciembre (tercer día consecutivo; ~449 millones en tres sesiones). Residual del movimiento de Mt. Gox de 34.358 BTC (~1.660 millones) a wallets nuevas. Coinbase confirmó un exploit de ~87,6 millones en fondos corporativos el 25 de diciembre vía bug de depósito; el CSO compartió detalles con Crypto ISAC. No hay suspensión de retiros ni impacto directo en fondos de clientes.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[BULL] de corto plazo para BTC. Los inflows de ETF y la recuperación del low del lunes generan bid. El overhang de Mt. Gox y el residual del exploit de Coinbase (bajo 100 millones y sin afectar clientes) limitan el upside. El movimiento está ligado de forma explícita a drivers cripto-específicos (ETF flows y residual on-chain), no solo a beta de tech.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>Los inflows de ETF proporcionan demanda institucional residual. La recuperación de precios genera short covering. El residual de Mt. Gox mantiene overhang de oferta latente. Soporte 48.000; resistencia 49.500. Si los fondos de Mt. Gox se identifican como distribución, la presión puede reaparecer.</p>
+  </article>
+
+  <article class="card">
+    <span class="tag mix">Mix · energía</span>
+    <h3>WTI sube a 80,90 y oro a 3.615; residual de tensiones y bid de cobertura contenido</h3>
+    <figure>
+      <img src="https://images.presentationgo.com/2025/06/bitcoin-trading-chart.jpg" alt="Gráfico de trading">
+      <figcaption>Gráfico de precios. El WTI y el oro operan al alza leve en un entorno de residual geopolítico y expectativas de hike de la Fed.</figcaption>
+    </figure>
+    <p class="lbl">Evento</p>
+    <p>El WTI cotiza cerca de 80,90 (+1,0%) y el oro cerca de 3.615 (+0,3%). El residual del strike a Cuba y claims de tensiones en Ormuz generan bid residual de riesgo de suministro en crudo. El oro encuentra soporte residual de cobertura pese a odds altas de hike de la Fed (~85-87% para enero). No hay interrupción material de flujos.</p>
+    <p class="lbl">Sentimiento</p>
+    <p>[MIX] para commodities. El residual geopolítico genera bid de corto plazo en WTI, mientras el oro se beneficia de residual de safe-haven pese a la fortaleza relativa del dólar y las expectativas de tasas más altas.</p>
+    <p class="lbl">Mecanismo de transmisión</p>
+    <p>El residual de headlines geopolíticos sostiene el risk premium en energía. El oro opera en rango por el balance entre safe-haven y carrying costs altos. Soporte WTI 80,20; resistencia 81,50. Oro soporte 3.590; resistencia 3.640.</p>
+  </article>
+
+  <p class="section-label">Volatilidad y liquidez</p>
+  <p>VIX de referencia cerca de 15,5. La volatilidad implícita de equity permanece contenida para fin de año. Liquidez de premarket moderada; el cash de EE.UU. reabre a las 09:30 ET. Spreads de futuros normales. DXY estable. BTC y ETH operan con volúmenes de fin de año; el movimiento de BTC está ligado de forma explícita a residual de risk-off por Cuba, inflows de ETF (~148 millones) y overhang de Mt. Gox, no solo a la beta de tech. No hay stress de funding material reportado. El oro y el WTI operan al alza leve.</p>
+  <figure>
+    <img src="https://images.presentationgo.com/2025/06/bitcoin-trading-chart.jpg" alt="Gráfico de Bitcoin">
+    <figcaption>Gráfico de Bitcoin. El precio recupera hacia 48.700 con soporte de inflows de ETF y residual de drivers cripto-específicos.</figcaption>
+  </figure>
+
+  <p class="section-label">Escenarios</p>
+  <div class="grid">
+    <div class="scen base">
+      <h3>Base · 65%</h3>
+      <p>Los futuros de índices consolidan cerca de los niveles actuales sin nuevos headlines de escalada en Cuba o China. NQ sostiene 28.000 y ES 7.440. BTC consolida entre 48.200 y 49.200 tras los inflows de ETF. El oro y el WTI permanecen en rango.</p>
+      <p>Objetivos: NQ 28.050–28.250; ES 7.450–7.490; XAU 3.600–3.630; WTI 80,50–81,20. BTC 48.400–49.200.</p>
+    </div>
+    <div class="scen inv">
+      <h3>Invalidación · 20%</h3>
+      <p>Catalizador: escalada del conflicto con Cuba o anuncio de represalias chinas. Zona de reversión: NQ pierde 28.000 y ES pierde 7.440. BTC pierde 48.000 con volumen si se confirman ventas de Mt. Gox o outflows de ETF.</p>
+      <p>En ese caso el residual de riesgo geopolítico se intensifica. Oro puede recuperar bid de cobertura más fuerte.</p>
+    </div>
+  </div>
+  <p class="muted">Residual ~15%: rango estrecho de fin de año, sin aceptación de nuevos lows. La apertura de cash a las 09:30 ET y los minutos de la Fed el miércoles deciden el sesgo.</p>
+
+  <p class="section-label">Nota técnica para algoritmos</p>
+  <div class="note">
+    <p><strong>Régimen:</strong> consolidación de corto plazo en índices y recuperación residual en BTC, impulsada por residual geopolítico contenido y drivers cripto-específicos (ETF inflows y overhang de Mt. Gox). No es trend-following puro. Liquidez de fin de año desaconseja posicionamiento agresivo sin hedge de gap.</p>
+    <p><strong>Ineficiencia:</strong> el residual del strike a Cuba y los curbs de chips no están plenamente descontados en el rango actual de NQ. El movimiento de BTC refleja el balance entre inflows de ETF y residual de Mt. Gox/Coinbase. Odds de hike de enero (~85%+) ya están parcialmente priced en yields.</p>
+    <p><strong>Niveles clave:</strong> NQ 28.000 / 28.300; ES 7.440 / 7.500; XAU 3.590 / 3.640; WTI 80,20 / 81,50; BTC 48.000 / 49.500. Monitorear volumen de cash a las 09:30 ET y cualquier movimiento on-chain de Mt. Gox.</p>
+  </div>
+
+  <footer>
+    <p>Reporte Diario de Mercado · 29 dic 2026. Datos de referencia de futuros y spot a la mañana. No es consejo de inversión. Fuentes: Bloomberg, Reuters, CoinDesk, Arkham, Farside Investors, FedWatch.</p>
+  </footer>
+</div>
+<script src="extra.js?v=17"></script>
+</body>
+</html>
